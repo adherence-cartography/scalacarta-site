@@ -645,49 +645,212 @@ html[data-theme="light"] .tip-meta{color:var(--muted);}
 
 <script>
 (function () {
-  // ── Hex grid constants ──────────────────────────────────────────────
-  var S       = 22;
-  var W       = +(S * Math.sqrt(3)).toFixed(4);   // 38.1051
-  var COLS    = 30;
-  var ROWS    = 18;
-  var PAD     = S;
+  // ── Geo-mosaic constants ────────────────────────────────────────────
+  var S        = 14;
+  var W        = +(S * Math.sqrt(3)).toFixed(4);
+  var COLS     = 68;
+  var ROWS     = 34;
+  var PAD      = S;
   var COL_STEP = W;
-  var ROW_STEP = S * 1.5;                          // 33
-  var ODD_OFF  = W / 2;                            // 19.0526
-  var SVG_W   = +(PAD + COLS * COL_STEP + ODD_OFF + PAD).toFixed(2);
-  var SVG_H   = +(PAD + (ROWS - 1) * ROW_STEP + S * 2 + PAD).toFixed(2);
-  var TOTAL   = COLS * ROWS;
+  var ROW_STEP = S * 1.5;
+  var ODD_OFF  = W / 2;
+  var SVG_W    = +(PAD + COLS * COL_STEP + ODD_OFF + PAD).toFixed(2);
+  var SVG_H    = +(PAD + (ROWS - 1) * ROW_STEP + S * 2 + PAD).toFixed(2);
 
-  // ── Boot SVG ────────────────────────────────────────────────────────
   var svg = document.getElementById('mosaic-svg');
   svg.setAttribute('viewBox', '0 0 ' + SVG_W + ' ' + SVG_H);
-  document.getElementById('stat-tiles').textContent = TOTAL;
 
   // ── Tier config ─────────────────────────────────────────────────────
-  var FOUNDER_IDX = 9 * COLS + 14; // row 9 col 14 = visual center of 30×18 grid
-
   var TIERS = {
-    founder:       { label: 'Founder',               color: '#f5f0e0', filter: 'glow-founder', cls: 't-founder'       },
-    institutional: { label: 'Institutional Partner', color: '#d4a843', filter: 'glow-gold',    cls: 't-institutional' },
-    validation:    { label: 'Validation Partner',    color: '#06b6d4', filter: 'glow-cyan',    cls: 't-validation'    },
-    affiliate:     { label: 'Affiliate Partner',     color: '#10b981', filter: 'glow-green',   cls: 't-affiliate'     },
-    student:       { label: 'Student Affiliate',     color: '#8b6ff5', filter: 'glow-purple',  cls: 't-student'       },
-    industry:      { label: 'Industry Partner',      color: '#f59e0b', filter: 'glow-amber',   cls: 't-industry'      }
+    founder:       { label:'Founder',               color:'#f5f0e0', filter:'glow-founder', cls:'t-founder'       },
+    institutional: { label:'Institutional Partner', color:'#d4a843', filter:'glow-gold',    cls:'t-institutional' },
+    validation:    { label:'Validation Partner',    color:'#06b6d4', filter:'glow-cyan',    cls:'t-validation'    },
+    affiliate:     { label:'Affiliate Partner',     color:'#10b981', filter:'glow-green',   cls:'t-affiliate'     },
+    student:       { label:'Student Affiliate',     color:'#8b6ff5', filter:'glow-purple',  cls:'t-student'       },
+    industry:      { label:'Industry Partner',      color:'#f59e0b', filter:'glow-amber',   cls:'t-industry'      }
   };
 
-  // ── Hex geometry helpers ─────────────────────────────────────────────
+  // ── Country lat/lon table (partner placement lookup) ─────────────────
+  var COUNTRY_LL = {
+    'Canada':['CA',60,-96],'United States':['US',38,-97],'United States of America':['US',38,-97],
+    'USA':['US',38,-97],'US':['US',38,-97],'Mexico':['MX',24,-102],'Guatemala':['GT',15,-90],
+    'Belize':['BZ',17,-88],'Honduras':['HN',15,-86],'El Salvador':['SV',14,-89],
+    'Nicaragua':['NI',13,-85],'Costa Rica':['CR',10,-84],'Panama':['PA',9,-80],
+    'Cuba':['CU',22,-79],'Jamaica':['JM',18,-77],'Haiti':['HT',19,-73],
+    'Dominican Republic':['DO',19,-70],'Puerto Rico':['PR',18,-67],
+    'Trinidad and Tobago':['TT',11,-61],'Barbados':['BB',13,-59],
+    'Saint Lucia':['LC',14,-61],'Grenada':['GD',12,-62],'Bahamas':['BS',24,-76],
+    'Antigua and Barbuda':['AG',17,-61],'Colombia':['CO',4,-74],
+    'Venezuela':['VE',8,-66],'Guyana':['GY',5,-59],'Suriname':['SR',4,-56],
+    'French Guiana':['GF',4,-53],'Brazil':['BR',-10,-53],'Ecuador':['EC',-2,-78],
+    'Peru':['PE',-10,-76],'Bolivia':['BO',-17,-65],'Paraguay':['PY',-23,-58],
+    'Uruguay':['UY',-33,-56],'Argentina':['AR',-34,-64],'Chile':['CL',-33,-71],
+    'Iceland':['IS',65,-18],'United Kingdom':['GB',54,-2],'UK':['GB',54,-2],
+    'Great Britain':['GB',54,-2],'England':['GB',52,-1],'Scotland':['GB',57,-4],
+    'Ireland':['IE',53,-8],'Portugal':['PT',39,-8],'Spain':['ES',40,-4],
+    'France':['FR',46,2],'Andorra':['AD',42,1],'Monaco':['MC',44,7],
+    'Luxembourg':['LU',50,6],'Belgium':['BE',51,4],'Netherlands':['NL',52,5],
+    'Germany':['DE',51,10],'Switzerland':['CH',47,8],'Austria':['AT',47,14],
+    'Italy':['IT',43,12],'San Marino':['SM',44,12],'Vatican City':['VA',42,12],
+    'Malta':['MT',36,14],'Denmark':['DK',56,10],'Norway':['NO',62,8],
+    'Sweden':['SE',62,15],'Finland':['FI',65,26],'Estonia':['EE',59,25],
+    'Latvia':['LV',57,25],'Lithuania':['LT',56,24],'Poland':['PL',52,20],
+    'Czech Republic':['CZ',50,15],'Czechia':['CZ',50,15],'Slovakia':['SK',49,19],
+    'Hungary':['HU',47,19],'Slovenia':['SI',46,15],'Croatia':['HR',45,16],
+    'Bosnia and Herzegovina':['BA',44,17],'Serbia':['RS',44,21],
+    'Montenegro':['ME',43,19],'North Macedonia':['MK',42,22],'Albania':['AL',41,20],
+    'Kosovo':['XK',42,21],'Greece':['GR',39,22],'Bulgaria':['BG',43,25],
+    'Romania':['RO',46,25],'Moldova':['MD',47,29],'Ukraine':['UA',49,32],
+    'Belarus':['BY',54,28],'Russia':['RU',62,98],'Georgia':['GE',42,43],
+    'Armenia':['AM',40,45],'Azerbaijan':['AZ',40,48],'Turkey':['TR',39,35],
+    'Türkiye':['TR',39,35],'Cyprus':['CY',35,33],'Syria':['SY',35,38],
+    'Lebanon':['LB',34,36],'Israel':['IL',31,35],'Palestine':['PS',32,35],
+    'Jordan':['JO',31,36],'Iraq':['IQ',33,44],'Iran':['IR',32,53],
+    'Kuwait':['KW',29,48],'Saudi Arabia':['SA',24,45],'Bahrain':['BH',26,51],
+    'Qatar':['QA',25,51],'United Arab Emirates':['AE',24,54],'UAE':['AE',24,54],
+    'Oman':['OM',22,58],'Yemen':['YE',16,48],'Morocco':['MA',32,-6],
+    'Algeria':['DZ',28,3],'Tunisia':['TN',34,9],'Libya':['LY',27,17],
+    'Egypt':['EG',27,30],'Mauritania':['MR',20,-11],'Western Sahara':['EH',25,-13],
+    'Cape Verde':['CV',16,-24],'Senegal':['SN',14,-14],'Gambia':['GM',13,-15],
+    'Guinea-Bissau':['GW',12,-15],'Guinea':['GN',11,-11],'Sierra Leone':['SL',9,-12],
+    'Liberia':['LR',6,-9],"Côte d'Ivoire":['CI',8,-6],"Cote d'Ivoire":['CI',8,-6],
+    'Ivory Coast':['CI',8,-6],'Ghana':['GH',8,-1],'Togo':['TG',8,1],
+    'Benin':['BJ',9,2],'Nigeria':['NG',10,8],'Mali':['ML',18,-2],
+    'Burkina Faso':['BF',13,-2],'Niger':['NE',17,9],'Chad':['TD',15,19],
+    'Cameroon':['CM',6,12],'Central African Republic':['CF',7,21],
+    'Equatorial Guinea':['GQ',2,9],'Gabon':['GA',-1,12],
+    'Sao Tome and Principe':['ST',1,7],'São Tomé and Príncipe':['ST',1,7],
+    'Republic of the Congo':['CG',-1,15],'Congo':['CG',-1,15],
+    'Democratic Republic of the Congo':['CD',-4,24],'DRC':['CD',-4,24],
+    'Sudan':['SD',15,30],'South Sudan':['SS',8,31],'Ethiopia':['ET',9,40],
+    'Eritrea':['ER',15,39],'Djibouti':['DJ',12,43],'Somalia':['SO',6,46],
+    'Kenya':['KE',1,38],'Uganda':['UG',1,32],'Tanzania':['TZ',-6,35],
+    'Rwanda':['RW',-2,30],'Burundi':['BI',-3,30],'Angola':['AO',-12,18],
+    'Zambia':['ZM',-14,28],'Zimbabwe':['ZW',-20,30],'Mozambique':['MZ',-18,35],
+    'Malawi':['MW',-14,34],'Namibia':['NA',-22,18],'Botswana':['BW',-22,24],
+    'South Africa':['ZA',-29,25],'Lesotho':['LS',-29,28],'Eswatini':['SZ',-26,31],
+    'Swaziland':['SZ',-26,31],'Madagascar':['MG',-20,47],'Comoros':['KM',-12,44],
+    'Mauritius':['MU',-20,57],'Seychelles':['SC',-5,55],
+    'Kazakhstan':['KZ',48,68],'Uzbekistan':['UZ',41,63],'Turkmenistan':['TM',40,59],
+    'Tajikistan':['TJ',39,71],'Kyrgyzstan':['KG',42,75],'Afghanistan':['AF',33,66],
+    'Pakistan':['PK',30,70],'India':['IN',21,78],'Sri Lanka':['LK',8,81],
+    'Nepal':['NP',28,84],'Bhutan':['BT',27,90],'Bangladesh':['BD',24,90],
+    'Maldives':['MV',4,73],'China':['CN',35,105],'Mongolia':['MN',46,103],
+    'North Korea':['KP',40,127],'South Korea':['KR',37,128],'Korea':['KR',37,128],
+    'Japan':['JP',37,138],'Taiwan':['TW',24,121],'Myanmar':['MM',19,96],
+    'Burma':['MM',19,96],'Thailand':['TH',15,101],'Laos':['LA',18,103],
+    'Vietnam':['VN',16,108],'Cambodia':['KH',12,105],'Malaysia':['MY',3,109],
+    'Singapore':['SG',1,104],'Indonesia':['ID',-2,118],'Philippines':['PH',13,122],
+    'Brunei':['BN',5,115],'Timor-Leste':['TL',-9,126],'East Timor':['TL',-9,126],
+    'Australia':['AU',-27,133],'New Zealand':['NZ',-42,174],
+    'Papua New Guinea':['PG',-6,145],'Fiji':['FJ',-18,178],
+    'Solomon Islands':['SB',-9,160],'Vanuatu':['VU',-16,167]
+  };
+
+  // ── Land sources: [lat, lon, size] ───────────────────────────────────
+  // BFS expands each seed by `size` cells to form continent fills
+  var LAND_SOURCES = [
+    // ─ North America ──────────────────────────────────────────────────
+    [ 60, -96, 30],  // Canada-Central
+    [ 65,-125, 12],  // Canada-Northwest
+    [ 47, -70,  8],  // Canada-East (Quebec/Maritime)
+    [ 38, -97, 28],  // USA-Continental
+    [ 64,-153,  5],  // Alaska
+    [ 27, -82,  2],  // Florida peninsula
+    [ 24,-102,  7],  // Mexico
+    [ 12, -85,  4],  // Central America (Guatemala–Panama)
+    [ 20, -75,  3],  // Caribbean (Cuba/Hispaniola cluster)
+    // ─ South America ──────────────────────────────────────────────────
+    [  5, -70,  7],  // N.South America (Colombia/Venezuela)
+    [  4, -56,  3],  // Guianas
+    [-10, -53, 16],  // Brazil-East
+    [ -2, -60,  8],  // Brazil-Amazon
+    [-25, -52,  6],  // Brazil-South
+    [ -5, -77,  7],  // Ecuador/Peru
+    [-17, -65,  4],  // Bolivia
+    [-33, -71,  5],  // Chile
+    [-34, -64,  9],  // Argentina
+    [-50, -70,  3],  // Patagonia
+    [-25, -57,  3],  // Paraguay/Uruguay
+    // ─ Europe ─────────────────────────────────────────────────────────
+    [ 40,  -6,  4],  // Iberian Peninsula
+    [ 46,   2,  4],  // France
+    [ 54,  -3,  4],  // British Isles
+    [ 65, -18,  1],  // Iceland
+    [ 62,  12,  7],  // Scandinavia (Norway/Sweden)
+    [ 65,  26,  3],  // Finland
+    [ 52,  10,  5],  // Germany/Benelux
+    [ 51,  20,  4],  // Poland/Czech/Slovakia
+    [ 46,  19,  5],  // Austria/Hungary/Balkans
+    [ 41,  16,  5],  // Italy/Greece
+    [ 44,  25,  3],  // Romania/Bulgaria
+    [ 57,  25,  2],  // Baltic states
+    [ 51,  30,  5],  // Ukraine/Belarus
+    // ─ Russia ─────────────────────────────────────────────────────────
+    [ 55,  37, 16],  // Russia-West (Moscow region)
+    [ 62,  98, 26],  // Russia-Siberia
+    [ 58, 148,  8],  // Russia-Far East
+    [ 70,  70,  7],  // Russia-Arctic
+    // ─ Turkey / Caucasus / Central Asia ───────────────────────────────
+    [ 39,  35,  5],  // Turkey (Anatolia)
+    [ 41,  44,  3],  // Caucasus
+    [ 42,  65, 10],  // Central Asia (Kazakhstan/Uzbekistan)
+    [ 40,  59,  3],  // Turkmenistan
+    [ 33,  66,  3],  // Afghanistan
+    // ─ Middle East ────────────────────────────────────────────────────
+    [ 33,  37,  3],  // Levant (Syria/Iraq/Israel)
+    [ 24,  45,  8],  // Arabian Peninsula
+    [ 32,  57,  6],  // Iran/Pakistan-West
+    // ─ Africa ─────────────────────────────────────────────────────────
+    [ 30,   7, 10],  // N.Africa-Maghreb
+    [ 22,  33,  8],  // N.Africa-East (Egypt/Sudan)
+    [ 12,   2, 10],  // West Africa (Nigeria/Sahel coast)
+    [ 14,  15,  6],  // Sahel (Mali/Niger/Chad)
+    [  5,  38,  7],  // East Africa (Kenya/Ethiopia)
+    [  0,  20,  9],  // Central Africa (Congo basin)
+    [ -4,  24,  9],  // DRC interior
+    [-20,  26, 11],  // Southern Africa
+    [-15,  36,  4],  // Mozambique/Malawi coast
+    [-20,  47,  3],  // Madagascar
+    // ─ South Asia ─────────────────────────────────────────────────────
+    [ 30,  70,  5],  // Pakistan/NW India
+    [ 21,  78, 13],  // India
+    [ 22,  92,  4],  // Bangladesh/NE India/Myanmar-N
+    // ─ East Asia ──────────────────────────────────────────────────────
+    [ 35, 105, 22],  // China
+    [ 46, 103,  6],  // Mongolia
+    [ 38, 127,  3],  // Korean Peninsula
+    [ 37, 138,  4],  // Japan
+    // ─ Southeast Asia ─────────────────────────────────────────────────
+    [ 17, 103,  7],  // Mainland SE Asia (Myanmar/Thailand/Laos/Vietnam)
+    [ 12, 106,  3],  // Cambodia/S.Vietnam
+    [  3, 109,  4],  // Malaysia/Singapore/Brunei
+    [ -2, 116,  6],  // Indonesia-West (Sumatra/Java/Kalimantan)
+    [  0, 127,  4],  // Indonesia-East (Sulawesi)
+    [ 13, 122,  3],  // Philippines
+    [ -6, 145,  4],  // Papua New Guinea
+    // ─ Oceania ────────────────────────────────────────────────────────
+    [-27, 133, 18],  // Australia
+    [-42, 174,  2]   // New Zealand
+  ];
+
+  // ── Grid math ─────────────────────────────────────────────────────────
+  function ll2rc(lat, lon) {
+    var col = Math.round((lon + 180) / 360 * (COLS - 2));
+    var row = Math.round((90 - lat) / 180 * (ROWS - 2));
+    return [
+      Math.max(0, Math.min(ROWS - 1, row)),
+      Math.max(0, Math.min(COLS - 1, col))
+    ];
+  }
+
   function hexPoints(cx, cy) {
     var hw = W / 2, hs = S / 2;
     return [
-      [cx,     cy - S ],
-      [cx + hw, cy - hs],
-      [cx + hw, cy + hs],
-      [cx,     cy + S ],
-      [cx - hw, cy + hs],
-      [cx - hw, cy - hs]
-    ].map(function (p) {
-      return p[0].toFixed(2) + ',' + p[1].toFixed(2);
-    }).join(' ');
+      [cx,      cy - S ], [cx + hw, cy - hs],
+      [cx + hw, cy + hs], [cx,      cy + S ],
+      [cx - hw, cy + hs], [cx - hw, cy - hs]
+    ].map(function(p){ return p[0].toFixed(2)+','+p[1].toFixed(2); }).join(' ');
   }
 
   function tileCenter(row, col) {
@@ -696,31 +859,119 @@ html[data-theme="light"] .tip-meta{color:var(--muted);}
     return [cx, cy];
   }
 
-  // ── Build empty grid ─────────────────────────────────────────────────
-  var tiles = new Array(TOTAL);
-
-  for (var r = 0; r < ROWS; r++) {
-    for (var c = 0; c < COLS; c++) {
-      var idx = r * COLS + c;
-      var ctr = tileCenter(r, c);
-      var poly = document.createElementNS('http://www.w3.org/2000/svg', 'polygon');
-      poly.setAttribute('points', hexPoints(ctr[0], ctr[1]));
-      poly.setAttribute('class', 'hex-tile hex-empty');
-      poly.style.animationDelay = (idx * 0.0028).toFixed(3) + 's';
-      poly.dataset.idx = idx;
-      svg.appendChild(poly);
-      tiles[idx] = { el: poly, partner: null };
-    }
+  // Odd-r offset hex neighbors
+  function hexNeighbors(row, col) {
+    var isOdd = row % 2 !== 0;
+    var n = isOdd
+      ? [[row-1,col],[row-1,col+1],[row,col-1],[row,col+1],[row+1,col],[row+1,col+1]]
+      : [[row-1,col-1],[row-1,col],[row,col-1],[row,col+1],[row+1,col-1],[row+1,col]];
+    return n.filter(function(rc) {
+      return rc[0] >= 0 && rc[0] < ROWS && rc[1] >= 0 && rc[1] < COLS;
+    });
   }
 
+  // ── Build country cell map ────────────────────────────────────────────
+  var COUNTRY_CELL = {};
+  Object.keys(COUNTRY_LL).forEach(function(name) {
+    var d = COUNTRY_LL[name];
+    COUNTRY_CELL[name.toLowerCase()] = ll2rc(d[1], d[2]);
+  });
+
+  // ── BFS continent fill ────────────────────────────────────────────────
+  var LAND = {};
+  LAND_SOURCES.forEach(function(src) {
+    var rc = ll2rc(src[0], src[1]);
+    var size = src[2];
+    var visited = {};
+    var startKey = rc[0] + ',' + rc[1];
+    visited[startKey] = true;
+    LAND[startKey] = true;
+    var queue = [rc];
+    var count = 1;
+    while (count < size && queue.length > 0) {
+      var next = [];
+      for (var qi = 0; qi < queue.length && count < size; qi++) {
+        var nbrs = hexNeighbors(queue[qi][0], queue[qi][1]);
+        for (var ni = 0; ni < nbrs.length && count < size; ni++) {
+          var nk = nbrs[ni][0] + ',' + nbrs[ni][1];
+          if (!visited[nk]) {
+            visited[nk] = true;
+            LAND[nk] = true;
+            next.push(nbrs[ni]);
+            count++;
+          }
+        }
+      }
+      queue = next;
+    }
+  });
+
+  // ── Tile store (sparse) ──────────────────────────────────────────────
+  var tileMap = {};
+  var tileSeq = 0;
+
+  function getOrCreateTile(row, col) {
+    var key = row + ',' + col;
+    if (tileMap[key]) return tileMap[key];
+    var ctr = tileCenter(row, col);
+    var poly = document.createElementNS('http://www.w3.org/2000/svg', 'polygon');
+    poly.setAttribute('points', hexPoints(ctr[0], ctr[1]));
+    poly.setAttribute('class', 'hex-tile hex-empty');
+    poly.style.animationDelay = (tileSeq++ * 0.004).toFixed(3) + 's';
+    svg.appendChild(poly);
+    var tile = { el: poly, partner: null };
+    tileMap[key] = tile;
+    return tile;
+  }
+
+  Object.keys(LAND).forEach(function(key) {
+    var p = key.split(',');
+    getOrCreateTile(+p[0], +p[1]);
+  });
+
+  var TOTAL = Object.keys(tileMap).length;
+  document.getElementById('stat-tiles').textContent = TOTAL;
+
+  // ── Country lookup (flexible match) ─────────────────────────────────
+  function findCountryCell(country) {
+    if (!country) return null;
+    var key = country.toLowerCase().trim();
+    if (COUNTRY_CELL[key]) return COUNTRY_CELL[key];
+    var keys = Object.keys(COUNTRY_CELL);
+    for (var i = 0; i < keys.length; i++) {
+      if (key.indexOf(keys[i]) >= 0 || keys[i].indexOf(key) >= 0) {
+        return COUNTRY_CELL[keys[i]];
+      }
+    }
+    return null;
+  }
+
+  // ── Spiral offsets for multiple partners from same country ───────────
+  var SPIRAL = [
+    [0,0],[0,1],[1,0],[-1,0],[0,-1],
+    [1,1],[-1,1],[1,-1],[-1,-1],
+    [0,2],[2,0],[-2,0],[0,-2],
+    [1,2],[-1,2],[2,1],[-2,1]
+  ];
+
+  var occupiedPartnerCells = {};
+
   // ── Render a partner tile ────────────────────────────────────────────
-  function renderPartner(partner, seq) {
-    // Founder always anchors to visual center regardless of seq
-    var tileIdx = partner.tier === 'founder'
-      ? FOUNDER_IDX
-      : ((seq % TOTAL) + TOTAL) % TOTAL;
-    var tile = tiles[tileIdx];
-    if (!tile) return;
+  function renderPartner(partner) {
+    var rc = findCountryCell(partner.country);
+    if (!rc) return;
+
+    var row, col, cellKey, placed = false;
+    for (var i = 0; i < SPIRAL.length; i++) {
+      row = Math.max(0, Math.min(ROWS - 1, rc[0] + SPIRAL[i][0]));
+      col = Math.max(0, Math.min(COLS - 1, rc[1] + SPIRAL[i][1]));
+      cellKey = row + ',' + col;
+      if (!occupiedPartnerCells[cellKey]) { placed = true; break; }
+    }
+    if (!placed) { row = rc[0]; col = rc[1]; cellKey = row + ',' + col; }
+
+    occupiedPartnerCells[cellKey] = true;
+    var tile = getOrCreateTile(row, col);
     var tier = TIERS[partner.tier] || TIERS.institutional;
     tile.partner = partner;
     var el = tile.el;
@@ -740,12 +991,12 @@ html[data-theme="light"] .tip-meta{color:var(--muted);}
   function updateStats(allPartners) {
     var count = Object.keys(allPartners).length;
     var countries = {};
-    Object.keys(allPartners).forEach(function (k) {
+    Object.keys(allPartners).forEach(function(k) {
       var c = allPartners[k].country;
       if (c) countries[c] = 1;
     });
     var cCount = Object.keys(countries).length;
-    var pct = Math.round((count / TOTAL) * 100);
+    var pct = TOTAL > 0 ? Math.round((count / TOTAL) * 100) : 0;
 
     document.getElementById('stat-partners').innerHTML  = '<em>' + count + '</em>';
     document.getElementById('stat-countries').innerHTML = '<em>' + cCount + '</em>';
@@ -762,16 +1013,15 @@ html[data-theme="light"] .tip-meta{color:var(--muted);}
     document.getElementById('counter-text').textContent = txt;
   }
 
-  // ── Profile card (click-to-open) ────────────────────────────────────
-  var backdrop   = document.getElementById('tip-backdrop');
-  var tip        = document.getElementById('tip');
-  var tipTier    = document.getElementById('tip-tier');
-  var tipName    = document.getElementById('tip-name');
-  var tipRole    = document.getElementById('tip-role');
-  var tipMeta    = document.getElementById('tip-meta');
-  var tipLinks   = document.getElementById('tip-links');
-  var tipOrcid   = document.getElementById('tip-orcid');
-  var tipLinkedin= document.getElementById('tip-linkedin');
+  // ── Profile card ─────────────────────────────────────────────────────
+  var backdrop    = document.getElementById('tip-backdrop');
+  var tipTier     = document.getElementById('tip-tier');
+  var tipName     = document.getElementById('tip-name');
+  var tipRole     = document.getElementById('tip-role');
+  var tipMeta     = document.getElementById('tip-meta');
+  var tipLinks    = document.getElementById('tip-links');
+  var tipOrcid    = document.getElementById('tip-orcid');
+  var tipLinkedin = document.getElementById('tip-linkedin');
 
   function openCard(el) {
     var tierKey = el.dataset.tier || 'institutional';
@@ -779,16 +1029,13 @@ html[data-theme="light"] .tip-meta{color:var(--muted);}
     tipTier.textContent = tier.label;
     tipTier.style.color = tier.color;
     tipName.textContent = el.dataset.name;
-
     var roleText = [el.dataset.role, el.dataset.affiliation].filter(Boolean).join(' · ');
-    tipRole.textContent    = roleText;
-    tipRole.style.display  = roleText ? 'block' : 'none';
-
+    tipRole.textContent   = roleText;
+    tipRole.style.display = roleText ? 'block' : 'none';
     var meta = [];
     if (el.dataset.flag)    meta.push(el.dataset.flag);
     if (el.dataset.country) meta.push(el.dataset.country);
     tipMeta.textContent = meta.join(' ');
-
     var hasOrcid    = !!el.dataset.orcid;
     var hasLinkedin = !!el.dataset.linkedin;
     tipOrcid.style.display    = hasOrcid    ? 'inline' : 'none';
@@ -796,19 +1043,16 @@ html[data-theme="light"] .tip-meta{color:var(--muted);}
     if (hasOrcid)    tipOrcid.href    = 'https://orcid.org/' + el.dataset.orcid;
     if (hasLinkedin) tipLinkedin.href = el.dataset.linkedin;
     tipLinks.style.display = (hasOrcid || hasLinkedin) ? 'flex' : 'none';
-
     backdrop.style.display = 'flex';
   }
 
-  function closeCard() {
-    backdrop.style.display = 'none';
-  }
+  function closeCard() { backdrop.style.display = 'none'; }
 
   document.getElementById('tip-close').addEventListener('click', closeCard);
-  backdrop.addEventListener('click', function (e) { if (e.target === backdrop) closeCard(); });
-  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeCard(); });
+  backdrop.addEventListener('click', function(e) { if (e.target === backdrop) closeCard(); });
+  document.addEventListener('keydown', function(e) { if (e.key === 'Escape') closeCard(); });
 
-  svg.addEventListener('click', function (e) {
+  svg.addEventListener('click', function(e) {
     var el = e.target;
     if (!el.dataset || !el.dataset.name) return;
     openCard(el);
@@ -816,23 +1060,22 @@ html[data-theme="light"] .tip-meta{color:var(--muted);}
 
   // ── Legend filter ─────────────────────────────────────────────────────
   var activeFilter = null;
-  document.querySelectorAll('.legend-item[data-tier]').forEach(function (item) {
-    item.addEventListener('click', function () {
+  document.querySelectorAll('.legend-item[data-tier]').forEach(function(item) {
+    item.addEventListener('click', function() {
       var t = item.dataset.tier;
       if (activeFilter === t) {
         activeFilter = null;
-        document.querySelectorAll('.legend-item[data-tier]').forEach(function (li) {
+        document.querySelectorAll('.legend-item[data-tier]').forEach(function(li) {
           li.classList.remove('dimmed');
         });
-        tiles.forEach(function (tile) {
-          tile.el.style.opacity = '';
-        });
+        Object.keys(tileMap).forEach(function(k) { tileMap[k].el.style.opacity = ''; });
       } else {
         activeFilter = t;
-        document.querySelectorAll('.legend-item[data-tier]').forEach(function (li) {
+        document.querySelectorAll('.legend-item[data-tier]').forEach(function(li) {
           li.classList.toggle('dimmed', li.dataset.tier !== t);
         });
-        tiles.forEach(function (tile) {
+        Object.keys(tileMap).forEach(function(k) {
+          var tile = tileMap[k];
           if (tile.partner) {
             tile.el.style.opacity = tile.partner.tier === t ? '1' : '0.12';
           }
@@ -843,7 +1086,7 @@ html[data-theme="light"] .tip-meta{color:var(--muted);}
 
   // ── Firebase ──────────────────────────────────────────────────────────
   var fbApp;
-  try { fbApp = firebase.app(); } catch (e) {
+  try { fbApp = firebase.app(); } catch(e) {
     fbApp = firebase.initializeApp({
       apiKey:            'AIzaSyBRUEGRPaIWHMlzn0lT9otbJQEYZs4Br1A',
       authDomain:        'adherence-project-2026.firebaseapp.com',
@@ -855,11 +1098,11 @@ html[data-theme="light"] .tip-meta{color:var(--muted);}
     });
   }
 
-  firebase.database(fbApp).ref('tessera_tiles').on('value', function (snap) {
+  firebase.database(fbApp).ref('tessera_tiles').on('value', function(snap) {
     var data = snap.val() || {};
 
-    // Reset all tiles to empty first
-    tiles.forEach(function (tile) {
+    Object.keys(tileMap).forEach(function(k) {
+      var tile = tileMap[k];
       tile.el.setAttribute('class', 'hex-tile hex-empty');
       tile.el.removeAttribute('filter');
       delete tile.el.dataset.name;
@@ -868,16 +1111,13 @@ html[data-theme="light"] .tip-meta{color:var(--muted);}
       delete tile.el.dataset.tier;
       tile.partner = null;
     });
+    occupiedPartnerCells = {};
 
-    // Sort by joinedAt then render in sequence
-    var keys = Object.keys(data).sort(function (a, b) {
+    var keys = Object.keys(data).sort(function(a, b) {
       return (data[a].joinedAt || 0) - (data[b].joinedAt || 0);
     });
 
-    keys.forEach(function (key, seq) {
-      var p = data[key];
-      renderPartner(p, typeof p.seq !== 'undefined' ? p.seq : seq);
-    });
+    keys.forEach(function(key) { renderPartner(data[key]); });
 
     updateStats(data);
   });
