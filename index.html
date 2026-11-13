@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width,initial-scale=1"/>
-<title>Scala Carta Foundation — TESSERA GRC: The Global Adherence Science Consortium</title>
-<meta name="description" content="Scala Carta Foundation operates TESSERA GRC — the world's first clinician-led adherence science consortium. Scholarships, research grants, governance standards, global partnerships, and the Community Gateway for pharmacies and outreach programs."/>
+<title>Scala Carta Foundation · Adherence research where the burden is highest</title>
+<meta name="description" content="Scala Carta Foundation is a 501(c)(3) nonprofit that trains and funds researchers in low- and middle-income countries to understand why patients stop taking their medicines, and publishes what they learn openly through the TESSERA research consortium."/>
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=IBM+Plex+Sans:wght@300;400;500;600&family=IBM+Plex+Mono:wght@300;400;500&display=swap" rel="stylesheet"/>
 <style>
@@ -1500,6 +1500,7 @@ footer{
 .s-next-h{font-family:var(--font-mono);font-size:0.58rem;letter-spacing:0.18em;text-transform:uppercase;color:var(--muted);margin-bottom:11px;}
 .s-next-item{display:flex;gap:10px;font-size:0.76rem;color:var(--muted);margin-bottom:7px;line-height:1.5;}
 .s-next-item span:first-child{color:var(--pe);flex-shrink:0;}
+@media(max-width:860px){.scf-programs,.scf-transparency{grid-template-columns:1fr !important;}.scf-tessera-band{grid-template-columns:1fr !important;}}
 </style>
 <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js" integrity="sha384-ajMUFBUFMCyjh8uxJg6bkGcKe9RTolyjwbxB3yES0QQMenP3Oztj/W9vA2SJPcIh" crossorigin="anonymous"></script>
 <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-database-compat.js" integrity="sha384-f6/UpzjTjIXASlp20cArQsaRh1EvHVJd5kegy/gYR9W2D0a32TnEqUEiW4Zm/5O0" crossorigin="anonymous"></script>
@@ -1537,11 +1538,12 @@ footer{
   </div>
   <div class="nav-links">
     <a class="nav-link" href="#what-we-do">Our Work</a>
-    <a class="nav-link" href="#membership">Membership</a>
-    <a class="nav-link" href="#research-exchange">Community</a>
+    <a class="nav-link" href="#normative">Open Science</a>
+    <a class="nav-link" href="#how-to-join">Join</a>
     <a class="nav-link" href="/mosaic/">The Mosaic</a>
-    <a class="nav-link" href="#grants">Impact</a>
+    <a class="nav-link" href="#adhere-ghana">ADHERE-Ghana</a>
     <a class="nav-link" href="#donate">Support</a>
+    <a class="nav-link" href="#transparency">Transparency</a>
     <a class="nav-cta" href="#apply">Apply to Join</a>
   </div>
   <button class="theme-toggle" id="theme-toggle" title="Toggle day/night mode" onclick="window.__scfToggleTheme&&window.__scfToggleTheme()">
@@ -1619,20 +1621,20 @@ footer{
 <section id="hero">
   <div class="hero-grid container-wide">
     <div class="hero-copy">
-      <div class="hero-kicker">SCALA CARTA FOUNDATION &middot; TESSERA GRC</div>
-      <h1 class="hero-headline">
-        The global network for<br>
-        adherence <em>science</em>
+      <div class="hero-kicker">SCALA CARTA FOUNDATION &middot; 501(c)(3) NONPROFIT</div>
+      <h1 class="hero-headline" style="font-size:clamp(2.3rem,4.3vw,3.7rem);">
+        <span style="white-space:nowrap;">Medicines only work</span><br>
+        when people<br><em>can take them.</em>
       </h1>
       <p class="hero-sub">
-        TESSERA GRC is the world's first clinician-led adherence science consortium. We fund
-        scholarships, govern research standards, connect investigators across 60+ countries,
-        and build the evidence infrastructure that makes precision adherence science possible
-        everywhere — not just where funding flows.
+        Half of patients with chronic disease do not take their medicines as prescribed, and the
+        burden falls hardest where research is thinnest. We train and fund researchers in low- and
+        middle-income countries to find out why, and we publish what they learn openly so treatment
+        works where it is needed most.
       </p>
       <div class="hero-actions">
-        <a href="#what-we-do" class="btn-gold">What TESSERA GRC Does</a>
-        <a href="#membership" class="btn-ghost">Membership Tiers</a>
+        <a href="#apply" class="btn-gold">Apply: free for researchers</a>
+        <a href="#donate" class="btn-ghost">Support our work</a>
       </div>
     </div>
 
@@ -1645,11 +1647,11 @@ footer{
         <div class="hero-counter-row">
           <div class="hero-counter-item">
             <div class="hero-counter-val">62+</div>
-            <div class="hero-counter-label">Countries</div>
+            <div class="hero-counter-label">Countries eligible for grants</div>
           </div>
           <div class="hero-counter-item">
-            <div class="hero-counter-val">5</div>
-            <div class="hero-counter-label">Programs</div>
+            <div class="hero-counter-val">Free</div>
+            <div class="hero-counter-label">For researchers</div>
           </div>
           <div class="hero-counter-item">
             <div class="hero-counter-val">Open</div>
@@ -1669,16 +1671,17 @@ footer{
     <div class="section-label"><span>01</span> Why This Matters</div>
     <div style="display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start;">
       <div>
-        <h2 style="font-family:var(--font-display);font-size:clamp(2rem,3.2vw,2.8rem);font-weight:300;color:#fff;line-height:1.2;margin-bottom:24px;">Non-adherence is the <em style="font-style:italic;color:var(--pe);">largest preventable</em> crisis in chronic disease</h2>
-        <p style="font-size:1rem;color:var(--muted);line-height:1.78;margin-bottom:20px;">An estimated <strong style="color:var(--bright);">125,000 deaths</strong> and <strong style="color:var(--bright);">$300 billion</strong> in avoidable healthcare costs occur annually in the United States alone — not from treatment failure, but from patients not taking their medications as prescribed.</p>
-        <p style="font-size:1rem;color:var(--muted);line-height:1.78;margin-bottom:20px;">Between <strong style="color:var(--bright);">30% and 50%</strong> of patients with chronic conditions do not adhere to their prescribed regimens. Yet most interventions treat all non-adherence the same — a critical error with measurable consequences.</p>
-        <p style="font-size:1rem;color:var(--muted);line-height:1.78;">Scala Carta Foundation exists to change that by funding and disseminating the research infrastructure that makes precise, behavioral phenotyping of non-adherence possible at scale.</p>
+        <h2 style="font-family:var(--font-display);font-size:clamp(2rem,3.2vw,2.8rem);font-weight:300;color:#fff;line-height:1.2;margin-bottom:24px;">Non-adherence is one of the <em style="font-style:italic;color:var(--pe);">largest preventable</em> problems in chronic disease</h2>
+        <p style="font-size:1rem;color:var(--muted);line-height:1.78;margin-bottom:20px;">An estimated <strong style="color:var(--bright);">125,000 deaths</strong> and <strong style="color:var(--bright);">$300 billion</strong> in avoidable healthcare costs occur annually in the United States alone because patients do not take their medications as prescribed.</p>
+        <p style="font-size:1rem;color:var(--muted);line-height:1.78;margin-bottom:20px;">Between <strong style="color:var(--bright);">30% and 50%</strong> of patients with chronic conditions do not adhere to their prescribed regimens. Yet most programs treat every missed dose the same way, although the causes differ.</p>
+        <p style="font-size:1rem;color:var(--muted);line-height:1.78;">Knowing <em>why</em> a patient stops is what makes the right help possible. That evidence is scarcest in low- and middle-income countries, where chronic disease is rising fastest.</p>
+        <p style="font-size:0.72rem;color:var(--dim);line-height:1.6;margin-top:18px;">Sources: World Health Organization, <em>Adherence to Long-Term Therapies: Evidence for Action</em> (2003); Osterberg &amp; Blaschke, <em>New England Journal of Medicine</em> 353:487 (2005).</p>
       </div>
       <div style="display:flex;flex-direction:column;gap:20px;">
         <div style="background:var(--card);border:1px solid var(--border);border-left:3px solid var(--red);border-radius:0 12px 12px 0;padding:24px 22px;">
           <div style="font-family:var(--font-mono);font-size:0.6rem;letter-spacing:0.22em;text-transform:uppercase;color:var(--muted);margin-bottom:8px;">Intentional Non-Adherence (INA)</div>
           <div style="font-family:var(--font-display);font-size:1.5rem;font-weight:300;color:#fff;margin-bottom:8px;">The patient chose not to</div>
-          <p style="font-size:0.85rem;color:var(--muted);line-height:1.65;">Driven by beliefs, distrust, perceived side effects, or calculated risk. Requires motivational and behavioral intervention, not reminders.</p>
+          <p style="font-size:0.85rem;color:var(--muted);line-height:1.65;">Driven by beliefs, distrust, perceived side effects, or calculated risk. Responds to motivational and behavioral intervention.</p>
         </div>
         <div style="background:var(--card);border:1px solid var(--border);border-left:3px solid var(--cyan);border-radius:0 12px 12px 0;padding:24px 22px;">
           <div style="font-family:var(--font-mono);font-size:0.6rem;letter-spacing:0.22em;text-transform:uppercase;color:var(--muted);margin-bottom:8px;">Unintentional Non-Adherence (UNA)</div>
@@ -1686,382 +1689,79 @@ footer{
           <p style="font-size:0.85rem;color:var(--muted);line-height:1.65;">Caused by forgetfulness, complexity, access barriers, or system failures. Requires structural support and simplification.</p>
         </div>
         <div style="background:rgba(212,168,67,0.04);border:1px solid rgba(212,168,67,0.18);border-radius:12px;padding:20px 22px;">
-          <p style="font-size:0.85rem;color:var(--muted);line-height:1.65;"><strong style="color:var(--pe);">MAP (Multidimensional Adherence Parameters)</strong> is the validated instrument that distinguishes INA from UNA, generating PEACS phenotypes that drive targeted intervention. Independently authored by Philip Morisky and deployed through ATLAS, MAP is the shared measurement standard that TESSERA GRC is built around.</p>
+          <p style="font-size:0.85rem;color:var(--muted);line-height:1.65;"><strong style="color:var(--pe);">MAP (Multidimensional Adherence Parameters)</strong> is the eight-item instrument TESSERA GRC is built around: a familiar 0 to 8 score plus an Architecture, Execution and Context profile. PEACS, a separate exploratory instrument, tracks longitudinal behavioral profiles.</p>
         </div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ═══════════════════════════════════════════════════════════════════
-     ETYMOLOGY
-═══════════════════════════════════════════════════════════════════════ -->
-<section id="etymology">
-  <div class="container-wide">
-    <div class="etymology-grid">
-      <div class="etymology-block">
-        <div class="ety-kicker">Latin &middot; tessera</div>
-        <div class="ety-word">TESSERA <em>GRC</em></div>
-        <div class="ety-meaning">In ancient Rome, a <strong>tessera</strong> was a small tile — the fundamental unit of a mosaic. Each piece distinct; the pattern only visible when assembled. <strong>TESSERA GRC</strong> is the Global Research Consortium of Scala Carta Foundation: a network of clinicians, scientists, and institutions whose individual contributions form a unified body of adherence science evidence.</div>
-        <div class="ety-pills"><span class="ety-pill">Global Research Consortium</span><span class="ety-pill">62+ Countries</span><span class="ety-pill">MAP Instrument</span></div>
-      </div>
-      <div class="etymology-divider"></div>
-      <div class="etymology-block">
-        <div class="ety-kicker">Latin &middot; scala &middot; Italian &middot; carta</div>
-        <div class="ety-word">Scala <em>Carta</em></div>
-        <div class="ety-meaning">A <strong>scala</strong> is a scale — both musical and measurable. A <strong>carta</strong> is a charter, a map, a foundational document. Together: <strong>Scala Carta</strong> is the measured map of human behavior. The Foundation takes its name from the conviction that behavior has structure, that structure is measurable, and that measurement is the first act of care.</div>
-        <div class="ety-pills"><span class="ety-pill">Adherence Science</span><span class="ety-pill">PEACS Phenotyping</span><span class="ety-pill">Behavioral Science</span></div>
-      </div>
-    </div>
-  </div>
-</section>
+
 
 <!-- ═══════════════════════════════════════════════════════════════════
-     WHAT TESSERA GRC DOES
+     WHAT WE DO
 ═══════════════════════════════════════════════════════════════════════ -->
-<section id="what-we-do" style="padding:80px 0;border-top:1px solid var(--border);">
+<section id="what-we-do" style="padding:88px 0;border-top:1px solid var(--border);">
   <div class="container">
-    <div class="section-label" style="justify-content:center;margin-bottom:24px;"><span>02</span> What TESSERA GRC Does</div>
-    <div style="text-align:center;margin-bottom:56px;">
-      <h2 style="font-family:var(--font-display);font-size:clamp(2rem,3.2vw,2.8rem);font-weight:300;color:#fff;line-height:1.2;margin-bottom:18px;">Infrastructure. Equity. Governance.<br><em style="color:var(--pe);">Science built for the long term.</em></h2>
-      <p style="font-size:1rem;color:var(--muted);line-height:1.75;max-width:640px;margin:0 auto;">Scala Carta Foundation funds researchers, stewards global data standards, and connects clinicians and scientists across 62+ countries. TESSERA GRC (Global Research Consortium) is the program through which this work is organized. ATLAS is the data collection platform members use at their tier.</p>
+    <div class="section-label"><span>02</span> What We Do</div>
+    <h2 style="font-family:var(--font-display);font-size:clamp(2rem,3.4vw,2.9rem);font-weight:300;color:#fff;line-height:1.2;margin-bottom:18px;max-width:760px;">Research capacity where the <em style="font-style:italic;color:var(--pe);">burden is highest.</em></h2>
+    <p style="font-size:1rem;color:var(--muted);line-height:1.75;max-width:720px;margin-bottom:44px;">We fund adherence research led by local investigators, publish what it finds openly, and work with communities to act on it. Three programs, one aim: evidence from the places that need it most, shared with everyone.</p>
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:20px;" class="scf-programs">
+      <div style="background:var(--card);border:1px solid var(--border);border-radius:14px;padding:28px 26px;border-top:3px solid var(--green);">
+        <div style="font-family:var(--font-mono);font-size:0.62rem;letter-spacing:0.18em;text-transform:uppercase;color:var(--green);margin-bottom:12px;">Program 01</div>
+        <h3 style="font-family:var(--font-display);font-size:1.6rem;font-weight:300;color:#fff;margin-bottom:12px;">TESSERA Research Grants</h3>
+        <p style="font-size:0.9rem;color:var(--muted);line-height:1.7;margin-bottom:16px;">Full or partial funding for adherence studies led by graduate students and early-career researchers in low- and middle-income countries. Every grant includes full access to ATLAS for the study (donated in kind by Adherence Cartography), plus training and mentoring. Nothing to pay, ever.</p>
+        <a href="#funding" style="font-family:var(--font-mono);font-size:0.62rem;letter-spacing:0.18em;text-transform:uppercase;color:var(--green);text-decoration:none;">How funding works &rarr;</a>
+      </div>
+      <div style="background:var(--card);border:1px solid var(--border);border-radius:14px;padding:28px 26px;border-top:3px solid var(--pe);">
+        <div style="font-family:var(--font-mono);font-size:0.62rem;letter-spacing:0.18em;text-transform:uppercase;color:var(--pe);margin-bottom:12px;">Program 02</div>
+        <h3 style="font-family:var(--font-display);font-size:1.6rem;font-weight:300;color:#fff;margin-bottom:12px;">Open Normative Science</h3>
+        <p style="font-size:0.9rem;color:var(--muted);line-height:1.7;margin-bottom:16px;">An open, citable reference for what adherence looks like by condition, country and population, so every study has a baseline to compare against. Every contributing site is credited. Volume 1 is in preparation.</p>
+        <a href="#normative" style="font-family:var(--font-mono);font-size:0.62rem;letter-spacing:0.18em;text-transform:uppercase;color:var(--pe);text-decoration:none;">About the publication &rarr;</a>
+      </div>
+      <div style="background:var(--card);border:1px solid var(--border);border-radius:14px;padding:28px 26px;border-top:3px solid var(--cyan);">
+        <div style="font-family:var(--font-mono);font-size:0.62rem;letter-spacing:0.18em;text-transform:uppercase;color:var(--cyan);margin-bottom:12px;">Program 03</div>
+        <h3 style="font-family:var(--font-display);font-size:1.6rem;font-weight:300;color:#fff;margin-bottom:12px;">Community Programs</h3>
+        <p style="font-size:0.9rem;color:var(--muted);line-height:1.7;margin-bottom:16px;">With local partners, we measure and improve adherence where care actually happens. Our first is ADHERE, a stroke-prevention adherence program in Ghana led by SASNET-Ghana with the Ministry of Health and Ghana Health Service, launching on World Stroke Day, October 29, 2026.</p>
+        <a href="mailto:philip.morisky@scalacartafoundation.org" style="font-family:var(--font-mono);font-size:0.62rem;letter-spacing:0.18em;text-transform:uppercase;color:var(--cyan);text-decoration:none;">Partner with us &rarr;</a>
+      </div>
     </div>
-
-    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-bottom:18px;">
-
-      <div style="background:var(--card);border:1px solid var(--border);border-radius:14px;padding:28px 24px;">
-        <div style="font-size:1.8rem;margin-bottom:14px;">&#127979;</div>
-        <div style="font-family:var(--font-mono);font-size:0.62rem;letter-spacing:0.18em;text-transform:uppercase;color:var(--pe);margin-bottom:8px;">Scholarships</div>
-        <div style="font-size:0.92rem;color:var(--bright);font-weight:500;margin-bottom:8px;">LMIC Research Grant Program</div>
-        <p style="font-size:0.84rem;color:var(--muted);line-height:1.65;">Full TESSERA membership fee waivers for graduate students and researchers at institutions in World Bank-classified low- and middle-income countries. No external funding required. No cost, no barrier.</p>
-      </div>
-
-      <div style="background:var(--card);border:1px solid var(--border);border-radius:14px;padding:28px 24px;">
-        <div style="font-size:1.8rem;margin-bottom:14px;">&#128196;</div>
-        <div style="font-family:var(--font-mono);font-size:0.62rem;letter-spacing:0.18em;text-transform:uppercase;color:var(--cyan);margin-bottom:8px;">Grants</div>
-        <div style="font-size:0.92rem;color:var(--bright);font-weight:500;margin-bottom:8px;">Research Contribution License (RCL)</div>
-        <p style="font-size:0.84rem;color:var(--muted);line-height:1.65;">A data-exchange pathway for researchers whose institutions restrict external platform subscriptions. Submit standardized aggregate MAP data and receive full instrument access, a formal letter of permission, and TESSERA authorship credit.</p>
-      </div>
-
-      <div style="background:var(--card);border:1px solid var(--border);border-radius:14px;padding:28px 24px;">
-        <div style="font-size:1.8rem;margin-bottom:14px;">&#128203;</div>
-        <div style="font-family:var(--font-mono);font-size:0.62rem;letter-spacing:0.18em;text-transform:uppercase;color:var(--base);margin-bottom:8px;">Research Network</div>
-        <div style="font-size:0.92rem;color:var(--bright);font-weight:500;margin-bottom:8px;">Research Exchange Pinboard</div>
-        <p style="font-size:0.84rem;color:var(--muted);line-height:1.65;">A live collaboration board for the global adherence community. Post active studies, call for international co-investigators, announce grant opportunities, and discover matching cohorts across 40+ countries. Research Affiliate tier and above can post.</p>
-      </div>
-
-      <div style="background:var(--card);border:1px solid var(--border);border-radius:14px;padding:28px 24px;">
-        <div style="font-size:1.8rem;margin-bottom:14px;">&#127757;</div>
-        <div style="font-family:var(--font-mono);font-size:0.62rem;letter-spacing:0.18em;text-transform:uppercase;color:var(--green);margin-bottom:8px;">Global Partnerships</div>
-        <div style="font-size:0.92rem;color:var(--bright);font-weight:500;margin-bottom:8px;">Institutional and Industry Partnerships</div>
-        <p style="font-size:0.84rem;color:var(--muted);line-height:1.65;">Formal partnership agreements with universities, health ministries, pharmacy networks, clinical research organizations, and pharmaceutical manufacturers. TESSERA partnerships establish data-sharing frameworks, co-publication terms, and advisory governance roles.</p>
-      </div>
-
-      <div style="background:var(--card);border:1px solid var(--border);border-radius:14px;padding:28px 24px;">
-        <div style="font-size:1.8rem;margin-bottom:14px;">&#128214;</div>
-        <div style="font-family:var(--font-mono);font-size:0.62rem;letter-spacing:0.18em;text-transform:uppercase;color:var(--purple);margin-bottom:8px;">Normative Science</div>
-        <div style="font-size:0.92rem;color:var(--bright);font-weight:500;margin-bottom:8px;">Global Normative Dataset Stewardship</div>
-        <p style="font-size:0.84rem;color:var(--muted);line-height:1.65;">TESSERA governs the world's only multi-site, multi-country MAP normative dataset. Members contribute aggregate data; TESSERA publishes validated phenotype benchmarks under open-access terms that any researcher can cite, replicate, or build on.</p>
-      </div>
-
-      <div style="background:var(--card);border:1px solid var(--border);border-radius:14px;padding:28px 24px;">
-        <div style="font-size:1.8rem;margin-bottom:14px;">&#127970;</div>
-        <div style="font-family:var(--font-mono);font-size:0.62rem;letter-spacing:0.18em;text-transform:uppercase;color:var(--amber);margin-bottom:8px;">Governance</div>
-        <div style="font-size:0.92rem;color:var(--bright);font-weight:500;margin-bottom:8px;">Jurisdictional Data Governance</div>
-        <p style="font-size:0.84rem;color:var(--muted);line-height:1.65;">TESSERA GRC establishes the governance, risk, and compliance framework for how MAP data is held, attributed, and shared across jurisdictions including the EU (GDPR), UAE (PDPL), and US (HIPAA). Institutions joining TESSERA inherit this framework — they do not have to build it themselves.</p>
-      </div>
-
-      <div style="background:var(--card);border:1px solid var(--border);border-radius:14px;padding:28px 24px;">
-        <div style="font-size:1.8rem;margin-bottom:14px;">&#127973;</div>
-        <div style="font-family:var(--font-mono);font-size:0.62rem;letter-spacing:0.18em;text-transform:uppercase;color:var(--base);margin-bottom:8px;">Community Gateway</div>
-        <div style="font-size:0.92rem;color:var(--bright);font-weight:500;margin-bottom:8px;">TESSERA Pharmacy &amp; Outreach Gateway</div>
-        <p style="font-size:0.84rem;color:var(--muted);line-height:1.65;">A no-login, browser-based kiosk tool for pharmacies, mobile outreach programs, and telehealth services to administer MAP assessments outside of clinical settings. Available to Institutional Partner members and above. Assessments contribute to the global adherence dataset under TESSERA data governance.</p>
-      </div>
-
-      <div style="background:var(--card);border:1px solid var(--border);border-radius:14px;padding:28px 24px;">
-        <div style="font-size:1.8rem;margin-bottom:14px;">&#127942;</div>
-        <div style="font-family:var(--font-mono);font-size:0.62rem;letter-spacing:0.18em;text-transform:uppercase;color:var(--pe);margin-bottom:8px;">Credentials</div>
-        <div style="font-size:0.92rem;color:var(--bright);font-weight:500;margin-bottom:8px;">TESSERA Professional Credential</div>
-        <p style="font-size:0.84rem;color:var(--muted);line-height:1.65;">Every TESSERA member receives a formal credential tied to their tier and active membership. These credentials appear in publications, thesis acknowledgments, grant applications, and researcher CVs — and are verifiable against the TESSERA member registry.</p>
-      </div>
-
-      <div style="background:rgba(212,168,67,0.05);border:1px solid rgba(212,168,67,0.28);border-radius:16px;padding:36px 40px;grid-column:1/-1;display:grid;grid-template-columns:auto 1fr;gap:36px;align-items:center;">
-        <div style="text-align:center;min-width:96px;">
-          <div style="font-size:2.6rem;line-height:1;">&#128101;</div>
-          <div style="font-family:var(--font-display);font-size:1.9rem;font-weight:300;color:var(--pe);letter-spacing:0.04em;margin-top:6px;">2027</div>
-          <div style="font-family:var(--font-mono);font-size:0.58rem;letter-spacing:0.18em;text-transform:uppercase;color:rgba(212,168,67,0.5);margin-top:2px;">Inaugural</div>
+    <div id="funding" style="margin-top:28px;background:var(--card);border:1px solid var(--border);border-left:3px solid var(--green);border-radius:14px;padding:36px 36px 32px;scroll-margin-top:90px;">
+      <div style="font-family:var(--font-mono);font-size:0.62rem;letter-spacing:0.18em;text-transform:uppercase;color:var(--green);margin-bottom:12px;">Research Funding</div>
+      <h3 style="font-family:var(--font-display);font-size:clamp(1.6rem,2.4vw,2.1rem);font-weight:300;color:#fff;line-height:1.25;margin-bottom:14px;">We fund studies, from data collection <em style="font-style:italic;color:var(--green);">to publication.</em></h3>
+      <p style="font-size:0.95rem;color:var(--muted);line-height:1.75;max-width:780px;margin-bottom:26px;">Good adherence studies in low-resource settings usually stall on small, practical costs. TESSERA Research Grants fund those studies, in full or in part, and give every grantee full access to ATLAS so that local researchers can run their own studies and publish under their own names. Grants are funded by donations to the Foundation, and donors can also endow a named one-year fellowship that carries one researcher&rsquo;s study from fieldwork to publication.</p>
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-bottom:26px;" class="scf-programs">
+        <div>
+          <div style="font-family:var(--font-mono);font-size:0.6rem;letter-spacing:0.18em;text-transform:uppercase;color:var(--dim);margin-bottom:8px;">Who can apply</div>
+          <p style="font-size:0.87rem;color:var(--muted);line-height:1.65;margin:0;">Graduate students and early-career researchers at institutions in low- and middle-income countries.</p>
         </div>
         <div>
-          <div style="font-family:var(--font-mono);font-size:0.62rem;letter-spacing:0.18em;text-transform:uppercase;color:var(--pe);margin-bottom:10px;">Flagship Event &middot; Summit &amp; Events</div>
-          <div style="font-family:var(--font-display);font-size:1.6rem;font-weight:300;color:#fff;line-height:1.2;margin-bottom:14px;">TESSERA Summit</div>
-          <p style="font-size:0.9rem;color:var(--muted);line-height:1.72;margin-bottom:10px;">The inaugural TESSERA Summit will convene member institutions, researchers, and industry partners for the first global conference dedicated exclusively to behavioral adherence phenotyping science. One agenda. One network. Every major contributor to this field in the same room.</p>
-          <div style="font-size:0.8rem;color:var(--muted);">Institutional Partner members and above &nbsp;&middot;&nbsp; Invitations + speaking track priority + pre-conference workshop access &nbsp;&middot;&nbsp; Location and agenda published to members first.</div>
+          <div style="font-family:var(--font-mono);font-size:0.6rem;letter-spacing:0.18em;text-transform:uppercase;color:var(--dim);margin-bottom:8px;">What grants cover</div>
+          <p style="font-size:0.87rem;color:var(--muted);line-height:1.65;margin:0;">Full ATLAS access for the study, plus full or partial funding of study costs: fieldwork and data collection, participant travel, translation, ethics review fees and open-access publication.</p>
+        </div>
+        <div>
+          <div style="font-family:var(--font-mono);font-size:0.6rem;letter-spacing:0.18em;text-transform:uppercase;color:var(--dim);margin-bottom:8px;">How awards are made</div>
+          <p style="font-size:0.87rem;color:var(--muted);line-height:1.65;margin:0;">The Foundation&rsquo;s board reviews every application. Each award will be published on this site with the researcher, country and amount.</p>
         </div>
       </div>
-
+      <div style="display:flex;gap:14px;flex-wrap:wrap;">
+        <a href="#apply" class="btn-large btn-primary-large">Apply for a grant</a>
+        <a href="#donate" class="btn-large btn-outline-large">Fund a researcher</a>
+      </div>
     </div>
-
-    <div style="background:rgba(212,168,67,0.03);border:1px solid rgba(212,168,67,0.14);border-radius:12px;padding:24px 32px;text-align:center;">
-      <p style="font-size:0.9rem;color:var(--muted);line-height:1.75;max-width:720px;margin:0 auto;">TESSERA membership includes access to the ATLAS platform at every tier. Members who want standalone platform access without consortium membership can get a workspace key at <a href="https://atlas.adherence.cc" target="_blank" rel="noopener" style="color:rgba(212,168,67,0.8);text-decoration:none;">atlas.adherence.cc</a>.</p>
-    </div>
-  </div>
-</section>
-
-
-<!-- ═══════════════════════════════════════════════════════════════════
-     FELLOWSHIP / RESEARCH EQUITY
-═══════════════════════════════════════════════════════════════════════ -->
-<section id="fellowship" style="padding:80px 0;border-top:1px solid var(--border);">
-  <div class="container">
-    <div style="display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center;">
-      <div>
-        <div class="section-label"><span>03</span> Research Equity</div>
-        <h2 style="font-family:var(--font-display);font-size:clamp(2rem,3.2vw,2.8rem);font-weight:300;color:#fff;line-height:1.2;margin-bottom:20px;">Science must travel where <em style="font-style:italic;color:var(--pe);">the burden is highest</em></h2>
-        <p style="font-size:1rem;color:var(--muted);line-height:1.78;margin-bottom:20px;">The global burden of medication non-adherence falls disproportionately on low- and middle-income countries, where chronic disease rates are rising fastest and research infrastructure is thinnest. TESSERA GRC was designed with this asymmetry in mind.</p>
-        <p style="font-size:1rem;color:var(--muted);line-height:1.78;margin-bottom:20px;">Through our <strong style="color:var(--green);">LMIC Grant Pathway</strong> and <strong style="color:var(--cyan);">Research Contribution License (RCL)</strong>, researchers at qualifying institutions can access full TESSERA membership, including MAP instrument access and co-authorship on normative studies, at no cost.</p>
-        <p style="font-size:1rem;color:var(--muted);line-height:1.78;">Donor support is what makes this possible. Every contribution to Scala Carta Foundation directly funds the participation of a researcher who would otherwise be excluded from the global evidence network.</p>
-      </div>
-      <div style="display:flex;flex-direction:column;gap:16px;">
-        <div style="background:rgba(16,185,129,0.05);border:1px solid rgba(16,185,129,0.2);border-radius:14px;padding:28px 24px;">
-          <div style="font-family:var(--font-mono);font-size:0.6rem;letter-spacing:0.22em;text-transform:uppercase;color:#10b981;margin-bottom:10px;">LMIC Grant Pathway</div>
-          <p style="font-size:0.9rem;color:var(--muted);line-height:1.65;margin-bottom:14px;">Full TESSERA membership fee waiver for researchers at institutions in World Bank-classified low- and middle-income countries.</p>
-          <div style="font-size:0.8rem;color:var(--muted);">62+ countries currently eligible &nbsp;&middot;&nbsp; <strong style="color:#10b981;">No fee. No barrier.</strong></div>
-        </div>
-        <div style="background:rgba(6,182,212,0.05);border:1px solid rgba(6,182,212,0.2);border-radius:14px;padding:28px 24px;">
-          <div style="font-family:var(--font-mono);font-size:0.6rem;letter-spacing:0.22em;text-transform:uppercase;color:#06b6d4;margin-bottom:10px;">Research Contribution License (RCL)</div>
-          <p style="font-size:0.9rem;color:var(--muted);line-height:1.65;margin-bottom:14px;">Researchers anywhere may contribute normative MAP data in exchange for full consortium membership, including institutional access to MAP scoring and co-authorship eligibility.</p>
-          <div style="font-size:0.8rem;color:var(--muted);">Open to all tiers &nbsp;&middot;&nbsp; <strong style="color:#06b6d4;">Data = access.</strong></div>
-        </div>
-      </div>
+    <div style="margin-top:28px;background:rgba(212,168,67,0.04);border:1px solid rgba(212,168,67,0.16);border-radius:14px;padding:26px 30px;display:grid;grid-template-columns:auto 1fr;gap:24px;align-items:center;" class="scf-tessera-band">
+      <div style="font-family:var(--font-display);font-size:2.2rem;font-weight:300;color:var(--pe);line-height:1;">TESSERA</div>
+      <p style="font-size:0.92rem;color:var(--muted);line-height:1.7;margin:0;">All three programs run through TESSERA, our research consortium. A <em>tessera</em> is a single tile in a mosaic: each researcher and site adds one, and together they form a picture of adherence no single study could show. Individual membership is free. <a href="/mosaic/" style="color:var(--pe);text-decoration:none;">See the mosaic &rarr;</a></p>
     </div>
   </div>
 </section>
 
-<!-- ═══════════════════════════════════════════════════════════════════
-     MEMBERSHIP TIERS
-═══════════════════════════════════════════════════════════════════════ -->
-<section id="membership">
-  <div class="container-wide">
-    <div class="tiers-intro">
-      <div class="section-label" style="justify-content:center;margin-bottom:14px;">Five Tiers <span>&middot; One Consortium</span></div>
-      <h2>Choose your <em>role in the network</em></h2>
-      <p>
-        Every tier grants consortium standing, data governance coverage, and a TESSERA credential.
-        The tier you choose reflects the scope of your engagement — from a single researcher earning
-        their first publication credit, to a health system contributing to global normative science,
-        to an industry partner accessing population-level real-world adherence data.
-        All tiers include ATLAS platform access for data collection.
-      </p>
-    </div>
 
-    <!-- Checkout success banner -->
-    <div id="checkout-success-banner">
-      Payment received. Complete your membership profile below to activate your workspace. Questions: <a href="mailto:consortium@scalacartafoundation.org" style="color:#10b981;">consortium@scalacartafoundation.org</a>
-    </div>
 
-    <!-- LMIC pricing toggle -->
-    <div class="lmic-toggle-row">
-      <span class="lmic-toggle-label">Pricing for LMIC institutions:</span>
-      <button class="lmic-toggle-btn" id="lmic-toggle-btn" onclick="toggleLMIC()">
-        <span class="lmic-toggle-no">Show LMIC rates</span>
-        <span class="lmic-toggle-yes">LMIC rates active</span>
-      </button>
-    </div>
 
-    <!-- Tier tab strip -->
-    <div class="tier-tab-strip" id="tier-tab-strip">
-      <button class="tier-tab tt-student" onclick="switchTierTab('student',this)">
-        <span class="ttab-name">Student Affiliate</span>
-        <span class="ttab-price">$199 / yr</span>
-      </button>
-      <button class="tier-tab tt-affiliate" onclick="switchTierTab('affiliate',this)">
-        <span class="ttab-pop">Most Popular</span>
-        <span class="ttab-name">Research Affiliate</span>
-        <span class="ttab-price">$499 / yr</span>
-      </button>
-      <button class="tier-tab tt-validation" onclick="switchTierTab('validation',this)">
-        <span class="ttab-name">Validation Partner</span>
-        <span class="ttab-price">$1,999 / yr</span>
-      </button>
-      <button class="tier-tab tt-institutional" onclick="switchTierTab('institutional',this)">
-        <span class="ttab-name">Institutional Partner</span>
-        <span class="ttab-price">$5,999 / yr</span>
-      </button>
-      <button class="tier-tab tt-industry" onclick="switchTierTab('industry',this)">
-        <span class="ttab-name">Industry Partner</span>
-        <span class="ttab-price">From $12K / yr</span>
-      </button>
-    </div>
 
-    <div class="tiers-panel" id="tiers-panel">
 
-      <!-- Tier 1: Student Affiliate -->
-      <div class="tier-card t-student">
-        <div class="tier-badge">Student</div>
-        <div class="tier-icon">&#127979;</div>
-        <div class="tier-name">Student<br>Affiliate</div>
-        <div class="tier-target">Graduate Students &middot; Clinical Trainees</div>
-        <div class="tier-price">
-          <span class="tier-price-amt" id="price-tier-4">$199</span>
-          <span class="tier-price-period" id="period-tier-4">/year</span>
-        </div>
-        <div class="tier-price-note">TESSERA Research Grant available — see below &nbsp;&middot;&nbsp; Institutional email required</div>
-        <div class="tier-divider"></div>
-        <ul class="tier-benefits">
-          <li><span class="tier-check">&#10003;</span> Formal authorization to use MMAS-8 / MAP in your study</li>
-          <li><span class="tier-check">&#10003;</span> ATLAS Student Workspace</li>
-          <li><span class="tier-check">&#10003;</span> MAP certification course access</li>
-          <li><span class="tier-check">&#10003;</span> Research Exchange (discover studies)</li>
-          <li><span class="tier-check">&#10003;</span> Mentor connection via Research Exchange</li>
-          <li><span class="tier-check">&#10003;</span> TESSERA Student credential (cited in publications and thesis acknowledgments)</li>
-          <li><span class="tier-check">&#10003;</span> Evidence Portfolio builder</li>
-          <li><span class="tier-check">&#10003;</span> PEACS interpretation training</li>
-          <li><span class="tier-check">&#10003;</span> Pathway to Research Affiliate upon degree completion</li>
-        </ul>
-        <a href="#apply" class="tier-cta" id="cta-tier-4" onclick="return sTierClick(4,event)">Subscribe Now</a>
-      </div>
 
-      <!-- Tier 2: Research Affiliate — Most Popular -->
-      <div class="tier-card t-affiliate">
-        <div class="tier-popular-ribbon">Most Popular</div>
-        <div class="tier-badge">Affiliate</div>
-        <div class="tier-icon">&#128203;</div>
-        <div class="tier-name">Research<br>Affiliate</div>
-        <div class="tier-target">Independent Researchers &middot; Labs</div>
-        <div class="tier-price">
-          <span class="tier-price-amt" id="price-tier-3">$499</span>
-          <span class="tier-price-period">/year</span>
-        </div>
-        <div class="tier-price-note">3 researcher accounts (access for up to 3 team members) &nbsp;&middot;&nbsp; LMIC from $49/yr</div>
-        <div class="tier-divider"></div>
-        <ul class="tier-benefits">
-          <li><span class="tier-check">&#10003;</span> ATLAS Research license (3 seats)</li>
-          <li><span class="tier-check">&#10003;</span> Research Exchange post and discovery</li>
-          <li><span class="tier-check">&#10003;</span> Normative benchmarking (read access)</li>
-          <li><span class="tier-check">&#10003;</span> TESSERA Affiliate credential</li>
-          <li><span class="tier-check">&#10003;</span> Annual benchmarking report</li>
-          <li><span class="tier-check">&#10003;</span> MAP certification for team</li>
-          <li><span class="tier-check">&#10003;</span> Structured real-world data export (CSV, SPSS-ready)</li>
-          <li><span class="tier-check">&#10003;</span> Acknowledgment in TESSERA consortium publications</li>
-        </ul>
-        <a href="#apply" class="tier-cta" id="cta-tier-3" onclick="return sTierClick(3,event)">Subscribe Now</a>
-      </div>
-
-      <!-- Tier 3: Validation Partner -->
-      <div class="tier-card t-validation">
-        <div class="tier-badge">Validation</div>
-        <div class="tier-icon">&#128202;</div>
-        <div class="tier-name">Validation<br>Partner</div>
-        <div class="tier-target">Research Centers &middot; Clinical Departments</div>
-        <div class="tier-price">
-          <span class="tier-price-amt" id="price-tier-2">$1,999</span>
-          <span class="tier-price-period">/year</span>
-        </div>
-        <div class="tier-price-note">Annual membership dues &nbsp;&middot;&nbsp; LMIC from $199/yr</div>
-        <div class="tier-divider"></div>
-        <ul class="tier-benefits">
-          <li><span class="tier-check">&#10003;</span> ATLAS Research Suite (up to 10 seats)</li>
-          <li><span class="tier-check">&#10003;</span> Guided MAP cross-cultural validation protocol, including item adaptation and psychometric review</li>
-          <li><span class="tier-check">&#10003;</span> Read access to TESSERA global normative benchmarks</li>
-          <li><span class="tier-check">&#10003;</span> Co-authorship eligibility on TESSERA normative publications</li>
-          <li><span class="tier-check">&#10003;</span> TESSERA Affiliate badge + credential</li>
-          <li><span class="tier-check">&#10003;</span> Semi-annual benchmarking report</li>
-          <li><span class="tier-check">&#10003;</span> Grant letters of support</li>
-          <li><span class="tier-check">&#10003;</span> Research Exchange posting rights</li>
-          <li><span class="tier-check">&#10003;</span> PEACS phenotype comparison tools</li>
-        </ul>
-        <a href="#apply" class="tier-cta" id="cta-tier-2" onclick="return sTierClick(2,event)">Apply Now</a>
-      </div>
-
-      <!-- Tier 4: Institutional Partner -->
-      <div class="tier-card t-institutional">
-        <div class="tier-badge">Flagship</div>
-        <div class="tier-icon">&#127963;</div>
-        <div class="tier-name">Institutional<br>Partner</div>
-        <div class="tier-target">Universities &middot; Health Systems &middot; Hospitals</div>
-        <div class="tier-price">
-          <span class="tier-price-amt" id="price-tier-1">$5,999</span>
-          <span class="tier-price-period">/year</span>
-        </div>
-        <div class="tier-price-note">Invoice &amp; PO accepted &nbsp;&middot;&nbsp; LMIC institutions from $999/yr</div>
-        <div class="tier-divider"></div>
-        <ul class="tier-benefits">
-          <li><span class="tier-check">&#10003;</span> Full ATLAS Research Suite (unlimited seats)</li>
-          <li><span class="tier-check">&#10003;</span> TESSERA Site designation (retained while membership is active) + Study ID</li>
-          <li><span class="tier-check">&#10003;</span> Multi-site PI dashboard</li>
-          <li><span class="tier-check">&#10003;</span> Data residency choice (US / EU / UAE / Brazil)</li>
-          <li><span class="tier-check">&#10003;</span> Co-authorship on normative publications</li>
-          <li><span class="tier-check">&#10003;</span> Quarterly PEACS benchmarking report</li>
-          <li><span class="tier-check">&#10003;</span> Direct access to the Scala Carta Foundation advisory team for study design consultation</li>
-          <li><span class="tier-check">&#10003;</span> Grant letters of support</li>
-          <li><span class="tier-check">&#10003;</span> TESSERA Summit invitation (inaugural event, 2027)</li>
-          <li><span class="tier-check">&#10003;</span> Input into ATLAS platform development roadmap</li>
-        </ul>
-        <a href="#apply" class="tier-cta" id="cta-tier-1" onclick="return sTierClick(1,event)">Apply Now</a>
-      </div>
-
-      <!-- Tier 5: Industry Partner -->
-      <div class="tier-card t-industry">
-        <div class="tier-badge">Industry</div>
-        <div class="tier-icon">&#127970;</div>
-        <div class="tier-name">Industry<br>Partner</div>
-        <div class="tier-target">Pharma &middot; Health Tech &middot; Payers</div>
-        <div class="tier-price-custom">From $12,000/yr</div>
-        <div class="tier-price-note">Negotiated engagement &nbsp;&middot;&nbsp; Multi-year discounts available</div>
-        <div class="tier-price-note" style="margin-top:2px;"><a href="mailto:industry@scalacartafoundation.org" style="color:rgba(245,158,11,0.65);text-decoration:none;">industry@scalacartafoundation.org</a></div>
-        <div class="tier-divider"></div>
-        <ul class="tier-benefits">
-          <li><span class="tier-check">&#10003;</span> ATLAS Industry Suite</li>
-          <li><span class="tier-check">&#10003;</span> Anonymized population adherence insights</li>
-          <li><span class="tier-check">&#10003;</span> Founding seat on the TESSERA Industry Advisory Council (inaugural cohort)</li>
-          <li><span class="tier-check">&#10003;</span> Co-branded research opportunities</li>
-          <li><span class="tier-check">&#10003;</span> Regulatory evidence package access</li>
-          <li><span class="tier-check">&#10003;</span> Disease-category population reports</li>
-          <li><span class="tier-check">&#10003;</span> PEACS phenotype segmentation</li>
-          <li><span class="tier-check">&#10003;</span> Custom country or indication scoping</li>
-          <li><span class="tier-check">&#10003;</span> TESSERA Summit speaking track</li>
-        </ul>
-        <a href="#apply" class="tier-cta" onclick="pickTier(5)">Start a Conversation</a>
-      </div>
-
-    </div><!-- /tiers-panel -->
-  </div>
-</section>
-
-<!-- ═══════════════════════════════════════════════════════════════════
-     DATA GOVERNANCE
-═══════════════════════════════════════════════════════════════════════ -->
-<section style="padding:64px 0;border-top:1px solid var(--border);">
-  <div class="container">
-    <div style="display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start;">
-      <div>
-        <div class="section-label"><span>&#9632;</span> Data &amp; Governance</div>
-        <h2 style="font-family:var(--font-display);font-size:clamp(1.8rem,2.8vw,2.4rem);font-weight:300;color:#fff;line-height:1.25;margin-bottom:18px;">What happens to<br><em style="color:var(--pe);">your data inside TESSERA</em></h2>
-        <p style="font-size:0.95rem;color:var(--muted);line-height:1.78;margin-bottom:16px;">Every institution's cohort is isolated. Your patient records never mix with another member's data. What contributes to the global normative dataset is anonymized aggregate MAP output — phenotype distributions and domain scores, stripped of all identifiers.</p>
-        <p style="font-size:0.95rem;color:var(--muted);line-height:1.78;margin-bottom:20px;">The TESSERA Data Governance Charter defines how MAP data is attributed, retained, and shared across jurisdictions. Member institutions inherit this framework on entry — they do not rebuild it from scratch for each study.</p>
-        <a href="mailto:industry@scalacartafoundation.org" style="display:inline-block;font-family:var(--font-mono);font-size:0.68rem;letter-spacing:0.12em;text-transform:uppercase;background:rgba(212,168,67,0.08);border:1px solid rgba(212,168,67,0.25);color:rgba(212,168,67,0.8);padding:11px 22px;border-radius:6px;text-decoration:none;transition:all 0.2s;" onmouseover="this.style.background='rgba(212,168,67,0.15)'" onmouseout="this.style.background='rgba(212,168,67,0.08)'">Request the Data Governance Charter &rarr;</a>
-      </div>
-      <div style="display:flex;flex-direction:column;gap:14px;">
-        <div style="background:rgba(78,156,245,0.05);border:1px solid rgba(78,156,245,0.18);border-radius:12px;padding:20px 22px;">
-          <div style="font-family:var(--font-mono);font-size:0.6rem;letter-spacing:0.18em;text-transform:uppercase;color:var(--blue);margin-bottom:8px;">EU &middot; GDPR</div>
-          <p style="font-size:0.84rem;color:var(--muted);line-height:1.65;margin:0;">TESSERA data processing for EU member institutions operates under a documented lawful basis. Data subject rights, retention limits, and processor agreements are covered in the Charter.</p>
-        </div>
-        <div style="background:rgba(6,182,212,0.05);border:1px solid rgba(6,182,212,0.18);border-radius:12px;padding:20px 22px;">
-          <div style="font-family:var(--font-mono);font-size:0.6rem;letter-spacing:0.18em;text-transform:uppercase;color:var(--cyan);margin-bottom:8px;">UAE &middot; PDPL</div>
-          <p style="font-size:0.84rem;color:var(--muted);line-height:1.65;margin:0;">Gulf-region members operate under the UAE Personal Data Protection Law framework. TESSERA maintains separate processing records for GCC jurisdictions.</p>
-        </div>
-        <div style="background:rgba(16,185,129,0.05);border:1px solid rgba(16,185,129,0.18);border-radius:12px;padding:20px 22px;">
-          <div style="font-family:var(--font-mono);font-size:0.6rem;letter-spacing:0.18em;text-transform:uppercase;color:var(--green);margin-bottom:8px;">US &middot; HIPAA &middot; IRB</div>
-          <p style="font-size:0.84rem;color:var(--muted);line-height:1.65;margin:0;">US clinical and research sites using MAP through ATLAS receive an IRB-ready data dictionary and BAA template on request. De-identified aggregate outputs do not trigger HIPAA obligations.</p>
-        </div>
-        <div style="background:rgba(212,168,67,0.04);border:1px solid rgba(212,168,67,0.16);border-radius:12px;padding:20px 22px;">
-          <div style="font-family:var(--font-mono);font-size:0.6rem;letter-spacing:0.18em;text-transform:uppercase;color:var(--pe);margin-bottom:8px;">Industry Partners &middot; Anonymized Insights</div>
-          <p style="font-size:0.84rem;color:var(--muted);line-height:1.65;margin:0;">Population-level adherence insights delivered to Industry Partners are PEACS phenotype distributions and domain-level aggregate scores. No raw records, no PII, no individual patient data. Segmented by indication, country, and care setting on request.</p>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
 
 <!-- ═══════════════════════════════════════════════════════════════════
      TESSERA NORMATIVE PUBLICATION
@@ -2070,38 +1770,38 @@ footer{
   <div class="container">
 
     <div style="text-align:center;margin-bottom:56px;">
-      <div class="section-label" style="justify-content:center;margin-bottom:14px;"><span>&#9670;</span> Open Science · Annual Publication</div>
-      <h2 style="font-family:var(--font-display);font-size:clamp(2rem,3.4vw,3rem);font-weight:300;color:#fff;line-height:1.2;margin-bottom:20px;">The world's first peer-reviewed<br><em style="font-style:italic;color:var(--pe);">global adherence norm.</em></h2>
-      <p style="font-size:1rem;color:var(--muted);line-height:1.78;max-width:680px;margin:0 auto;">The TESSERA Annual Normative Publication is a peer-reviewed, open-access scientific reference that every researcher using MAP, PEACS, or MMAS-8 can cite. Published by the Scala Carta Foundation. Co-authored by consortium contributors. Freely available to all.</p>
+      <div class="section-label" style="justify-content:center;margin-bottom:14px;"><span>03</span> Open Science</div>
+      <h2 style="font-family:var(--font-display);font-size:clamp(2rem,3.4vw,3rem);font-weight:300;color:#fff;line-height:1.2;margin-bottom:20px;">An open, citable<br><em style="font-style:italic;color:var(--pe);">global adherence norm.</em></h2>
+      <p style="font-size:1rem;color:var(--muted);line-height:1.78;max-width:680px;margin:0 auto;">The TESSERA Annual Normative Publication will be a peer-reviewed, open-access scientific reference that every researcher using MAP, PEACS, or MMAS-8 can cite. Published by the Scala Carta Foundation. Co-authored by consortium contributors. Freely available to all.</p>
     </div>
 
     <!-- What it is — full description -->
     <div style="display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start;margin-bottom:64px;">
       <div>
         <div style="font-family:var(--font-mono);font-size:0.62rem;letter-spacing:0.18em;text-transform:uppercase;color:var(--purple);margin-bottom:14px;">What the publication contains</div>
-        <h3 style="font-family:var(--font-display);font-size:1.5rem;font-weight:300;color:#fff;line-height:1.3;margin-bottom:16px;">Validated normative ranges your study can be measured against.</h3>
-        <p style="font-size:0.92rem;color:var(--muted);line-height:1.76;margin-bottom:14px;">The TESSERA normative dataset captures MAP Phenotypic Expression (PE) scores and PEACS predictive profiles drawn from multi-site, multi-country submissions by active consortium members. It answers the question every adherence researcher eventually asks: <em style="color:var(--text);">what is actually normal for this condition, in this region, in this population?</em></p>
-        <p style="font-size:0.92rem;color:var(--muted);line-height:1.76;margin-bottom:20px;">No existing peer-reviewed publication answers this question at global scale with a validated behavioral instrument. The TESSERA Normative Publication is the first.</p>
+        <h3 style="font-family:var(--font-display);font-size:1.5rem;font-weight:300;color:#fff;line-height:1.3;margin-bottom:16px;">Normative ranges your study can be measured against.</h3>
+        <p style="font-size:0.92rem;color:var(--muted);line-height:1.76;margin-bottom:14px;">The TESSERA normative publication draws on the ATLAS Global Dataset, made available to the Foundation by Adherence Cartography for open science, together with data that sites contribute directly through the TESSERA template. It captures MAP Predictive Emergence (PE) scores and PEACS profiles across sites and countries. It answers the question every adherence researcher eventually asks: <em style="color:var(--text);">what is actually normal for this condition, in this region, in this population?</em></p>
+        <p style="font-size:0.92rem;color:var(--muted);line-height:1.76;margin-bottom:20px;">The TESSERA Normative Publication is designed to answer it at global scale, with every contributing site credited.</p>
         <div style="display:flex;flex-direction:column;gap:10px;">
           <div style="display:flex;align-items:flex-start;gap:12px;">
             <span style="color:var(--pe);flex-shrink:0;margin-top:3px;font-size:0.85rem;">&#10003;</span>
-            <div style="font-size:0.88rem;color:var(--muted);line-height:1.55;"><strong style="color:var(--text);">Global MAP PE norms</strong> — Phenotypic Expression score distributions (Architecture, Execution, Context-Guard) by condition, country, and demographic group</div>
+            <div style="font-size:0.88rem;color:var(--muted);line-height:1.55;"><strong style="color:var(--text);">Global MAP PE norms</strong>: Predictive Emergence score distributions (Architecture, Execution, Context) by condition, country, and demographic group</div>
           </div>
           <div style="display:flex;align-items:flex-start;gap:12px;">
             <span style="color:var(--pe);flex-shrink:0;margin-top:3px;font-size:0.85rem;">&#10003;</span>
-            <div style="font-size:0.88rem;color:var(--muted);line-height:1.55;"><strong style="color:var(--text);">PEACS phenotype prevalence</strong> — Optimal, Good, Moderate, Poor, and Critical tier rates per therapeutic area and OECD vs. LMIC classification</div>
+            <div style="font-size:0.88rem;color:var(--muted);line-height:1.55;"><strong style="color:var(--text);">PEACS phenotype prevalence</strong>: Optimal, Good, Moderate, Poor, and Critical tier rates per therapeutic area and OECD vs. LMIC classification</div>
           </div>
           <div style="display:flex;align-items:flex-start;gap:12px;">
             <span style="color:var(--pe);flex-shrink:0;margin-top:3px;font-size:0.85rem;">&#10003;</span>
-            <div style="font-size:0.88rem;color:var(--muted);line-height:1.55;"><strong style="color:var(--text);">INA vs. UNA rates</strong> — intentional vs. unintentional non-adherence stratified by condition, care setting, and region</div>
+            <div style="font-size:0.88rem;color:var(--muted);line-height:1.55;"><strong style="color:var(--text);">INA vs. UNA rates</strong>: intentional vs. unintentional non-adherence stratified by condition, care setting, and region</div>
           </div>
           <div style="display:flex;align-items:flex-start;gap:12px;">
             <span style="color:var(--pe);flex-shrink:0;margin-top:3px;font-size:0.85rem;">&#10003;</span>
-            <div style="font-size:0.88rem;color:var(--muted);line-height:1.55;"><strong style="color:var(--text);">MMAS-8 reference distributions</strong> — full score distribution curves with percentile tables suitable for sample size calculations and benchmarking</div>
+            <div style="font-size:0.88rem;color:var(--muted);line-height:1.55;"><strong style="color:var(--text);">MMAS-8 reference distributions</strong>: full score distribution curves with percentile tables suitable for sample size calculations and benchmarking</div>
           </div>
           <div style="display:flex;align-items:flex-start;gap:12px;">
             <span style="color:var(--pe);flex-shrink:0;margin-top:3px;font-size:0.85rem;">&#10003;</span>
-            <div style="font-size:0.88rem;color:var(--muted);line-height:1.55;"><strong style="color:var(--text);">Open methodology</strong> — full instrument definitions, scoring formulas, data governance certification, and contributor attribution</div>
+            <div style="font-size:0.88rem;color:var(--muted);line-height:1.55;"><strong style="color:var(--text);">Open methodology</strong>: full instrument definitions, scoring formulas, data governance certification, and contributor attribution</div>
           </div>
         </div>
       </div>
@@ -2112,46 +1812,16 @@ footer{
           <div style="display:flex;align-items:center;gap:12px;margin-bottom:16px;">
             <div style="font-size:2rem;">&#128214;</div>
             <div>
-              <div style="font-family:var(--font-mono);font-size:0.6rem;letter-spacing:0.18em;text-transform:uppercase;color:rgba(139,111,245,0.7);margin-bottom:4px;">TESSERA · Vol. 1 · 2026</div>
+              <div style="font-family:var(--font-mono);font-size:0.6rem;letter-spacing:0.18em;text-transform:uppercase;color:rgba(139,111,245,0.7);margin-bottom:4px;">TESSERA · Vol. 1 · In preparation</div>
               <div style="font-size:0.96rem;color:var(--bright);font-weight:500;line-height:1.3;">Global Normative Reference for Medication Adherence Phenotyping</div>
             </div>
           </div>
           <div style="font-size:0.82rem;color:var(--muted);line-height:1.65;margin-bottom:14px;font-style:italic;">Morisky P, et al. (TESSERA GRC Consortium). <em>Global Normative Reference for Medication Adherence Phenotyping: MAP, PEACS, and MMAS-8 Norms from a Multi-Site, Multi-Country Dataset.</em> Scala Carta Foundation. 2026.</div>
-          <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px;">
-            <span style="background:rgba(139,111,245,0.12);border:1px solid rgba(139,111,245,0.25);border-radius:20px;padding:3px 11px;font-size:0.7rem;font-family:var(--font-mono);color:rgba(139,111,245,0.8);letter-spacing:0.06em;">Peer-Reviewed</span>
-            <span style="background:rgba(16,185,129,0.1);border:1px solid rgba(16,185,129,0.25);border-radius:20px;padding:3px 11px;font-size:0.7rem;font-family:var(--font-mono);color:rgba(16,185,129,0.8);letter-spacing:0.06em;">Open Access</span>
-            <span style="background:rgba(212,168,67,0.1);border:1px solid rgba(212,168,67,0.25);border-radius:20px;padding:3px 11px;font-size:0.7rem;font-family:var(--font-mono);color:rgba(212,168,67,0.8);letter-spacing:0.06em;">DOI Assigned</span>
-            <span style="background:rgba(6,182,212,0.1);border:1px solid rgba(6,182,212,0.25);border-radius:20px;padding:3px 11px;font-size:0.7rem;font-family:var(--font-mono);color:rgba(6,182,212,0.8);letter-spacing:0.06em;">Consortium Co-Authored</span>
-          </div>
-          <div style="background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.08);border-radius:8px;padding:12px 14px;">
-            <div style="font-family:var(--font-mono);font-size:0.58rem;letter-spacing:0.14em;text-transform:uppercase;color:var(--dim);margin-bottom:8px;">2026 Publication Timeline</div>
-            <div style="display:flex;flex-direction:column;gap:6px;">
-              <div style="display:flex;align-items:center;gap:10px;font-size:0.78rem;"><span style="color:var(--green);font-size:0.65rem;">&#9679;</span><span style="color:var(--muted);">Q2 2026 &nbsp;·&nbsp; Consortium data submission window opens</span></div>
-              <div style="display:flex;align-items:center;gap:10px;font-size:0.78rem;"><span style="color:var(--pe);font-size:0.65rem;">&#9679;</span><span style="color:var(--muted);">Q3 2026 &nbsp;·&nbsp; Data freeze + peer review begins</span></div>
-              <div style="display:flex;align-items:center;gap:10px;font-size:0.78rem;"><span style="color:rgba(139,111,245,0.7);font-size:0.65rem;">&#9679;</span><span style="color:var(--muted);">Q4 2026 &nbsp;·&nbsp; Open-access publication with DOI</span></div>
-            </div>
-          </div>
+          <div style="font-family:var(--font-mono);font-size:0.62rem;letter-spacing:0.12em;text-transform:uppercase;color:var(--pe);">Open access &middot; Consortium co-authored &middot; Data submission window open</div>
+          <div style="font-size:0.74rem;color:var(--muted);line-height:1.55;margin-top:10px;">Data source and disclosure: the ATLAS Global Dataset, operated by Adherence Cartography, which shares a founder with the Foundation. The publication states this relationship and how the data was made available.</div>
+          
         </div>
 
-        <!-- Why it is distinct from GAI -->
-        <div style="background:rgba(255,255,255,0.02);border:1px solid rgba(255,255,255,0.08);border-radius:14px;padding:24px 22px;">
-          <div style="font-family:var(--font-mono);font-size:0.6rem;letter-spacing:0.18em;text-transform:uppercase;color:var(--dim);margin-bottom:12px;">TESSERA Publication vs. GAI Industry Reports</div>
-          <div style="display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid rgba(255,255,255,0.07);border-radius:8px;overflow:hidden;font-size:0.75rem;">
-            <div style="background:rgba(139,111,245,0.07);border-right:1px solid rgba(255,255,255,0.07);padding:10px 12px;font-family:var(--font-mono);font-size:0.6rem;letter-spacing:0.1em;text-transform:uppercase;color:rgba(139,111,245,0.75);">TESSERA</div>
-            <div style="background:rgba(212,168,67,0.04);padding:10px 12px;font-family:var(--font-mono);font-size:0.6rem;letter-spacing:0.1em;text-transform:uppercase;color:rgba(212,168,67,0.6);">GAI (via ATLAS)</div>
-            <div style="border-top:1px solid rgba(255,255,255,0.07);border-right:1px solid rgba(255,255,255,0.07);padding:8px 12px;color:var(--muted);">Peer-reviewed, citable</div>
-            <div style="border-top:1px solid rgba(255,255,255,0.07);padding:8px 12px;color:var(--muted);">Proprietary intelligence report</div>
-            <div style="border-top:1px solid rgba(255,255,255,0.07);border-right:1px solid rgba(255,255,255,0.07);padding:8px 12px;color:var(--muted);">Open access, free to all</div>
-            <div style="border-top:1px solid rgba(255,255,255,0.07);padding:8px 12px;color:var(--muted);">Subscription ($5K–$25K/yr)</div>
-            <div style="border-top:1px solid rgba(255,255,255,0.07);border-right:1px solid rgba(255,255,255,0.07);padding:8px 12px;color:var(--muted);">Annual phenotype norms (snapshot)</div>
-            <div style="border-top:1px solid rgba(255,255,255,0.07);padding:8px 12px;color:var(--muted);">Quarterly + real-time (live API)</div>
-            <div style="border-top:1px solid rgba(255,255,255,0.07);border-right:1px solid rgba(255,255,255,0.07);padding:8px 12px;color:var(--muted);">For academic researchers</div>
-            <div style="border-top:1px solid rgba(255,255,255,0.07);padding:8px 12px;color:var(--muted);">For pharma, HEOR, payers</div>
-            <div style="border-top:1px solid rgba(255,255,255,0.07);border-right:1px solid rgba(255,255,255,0.07);padding:8px 12px;color:var(--muted);">Consortium co-authored</div>
-            <div style="border-top:1px solid rgba(255,255,255,0.07);padding:8px 12px;color:var(--muted);">Adherence Cartography / ATLAS</div>
-          </div>
-          <div style="font-size:0.74rem;color:var(--dim);line-height:1.55;margin-top:10px;">Both draw from the same prospective ATLAS dataset. The distinction is purpose: TESSERA is open science; GAI is commercial intelligence. A researcher cites TESSERA. A pharma HEOR team buys GAI.</div>
-        </div>
 
       </div>
     </div>
@@ -2162,7 +1832,7 @@ footer{
         <div>
           <div style="font-family:var(--font-mono);font-size:0.6rem;letter-spacing:0.2em;text-transform:uppercase;color:rgba(212,168,67,0.6);margin-bottom:12px;">How to earn co-authorship</div>
           <h3 style="font-family:var(--font-display);font-size:1.25rem;font-weight:300;color:#fff;line-height:1.3;margin-bottom:12px;">Your data. Your name on the paper.</h3>
-          <p style="font-size:0.86rem;color:var(--muted);line-height:1.68;">Every Validation Partner (Tier 2) and above who submits qualifying normative data to the TESSERA data window is listed as a consortium co-author on the annual publication. The minimum contribution threshold is 30 MAP assessments from a documented patient cohort.</p>
+          <p style="font-size:0.86rem;color:var(--muted);line-height:1.68;">Every contributing site, whether its data comes through the ATLAS Global Dataset or the TESSERA template, has its investigators listed as consortium co-authors on the annual publication when they meet ICMJE authorship criteria, whatever their membership type. The minimum contribution threshold is 30 MAP assessments from a documented patient cohort.</p>
         </div>
         <div style="display:flex;flex-direction:column;gap:12px;">
           <div style="font-family:var(--font-mono);font-size:0.6rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--dim);margin-bottom:4px;">Contribution requirements</div>
@@ -2173,8 +1843,8 @@ footer{
         </div>
         <div style="display:flex;flex-direction:column;gap:12px;">
           <div style="font-family:var(--font-mono);font-size:0.6rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--dim);margin-bottom:4px;">What contributors receive</div>
-          <div style="display:flex;align-items:flex-start;gap:10px;font-size:0.83rem;color:var(--muted);line-height:1.55;"><span style="color:var(--green);flex-shrink:0;">&#10003;</span> Named consortium co-authorship (Validation Partner+) with DOI-linked attribution</div>
-          <div style="display:flex;align-items:flex-start;gap:10px;font-size:0.83rem;color:var(--muted);line-height:1.55;"><span style="color:var(--green);flex-shrink:0;">&#10003;</span> Acknowledgment in publication for all contributing Research Affiliates</div>
+          <div style="display:flex;align-items:flex-start;gap:10px;font-size:0.83rem;color:var(--muted);line-height:1.55;"><span style="color:var(--green);flex-shrink:0;">&#10003;</span> Named consortium co-authorship for contributors who meet ICMJE criteria, with DOI-linked attribution</div>
+          <div style="display:flex;align-items:flex-start;gap:10px;font-size:0.83rem;color:var(--muted);line-height:1.55;"><span style="color:var(--green);flex-shrink:0;">&#10003;</span> Acknowledgment in the publication for every other contributor</div>
           <div style="display:flex;align-items:flex-start;gap:10px;font-size:0.83rem;color:var(--muted);line-height:1.55;"><span style="color:var(--green);flex-shrink:0;">&#10003;</span> TESSERA Normative Contributor credential badge on your member profile and CV</div>
           <div style="display:flex;align-items:flex-start;gap:10px;font-size:0.83rem;color:var(--muted);line-height:1.55;"><span style="color:var(--green);flex-shrink:0;">&#10003;</span> Pre-publication access to normative tables for your own study benchmarking</div>
           <a href="/assets/TESSERA_Normative_Contribution_Template.xlsx" download style="display:inline-flex;align-items:center;gap:8px;margin-top:6px;padding:9px 18px;background:rgba(212,168,67,0.1);border:1px solid rgba(212,168,67,0.3);border-radius:8px;font-size:0.8rem;font-family:var(--font-mono);letter-spacing:0.06em;color:rgba(212,168,67,0.85);text-decoration:none;transition:all 0.18s;" onmouseover="this.style.background='rgba(212,168,67,0.18)'" onmouseout="this.style.background='rgba(212,168,67,0.1)'">&#8595; Contribution Template (xlsx)</a>
@@ -2186,18 +1856,18 @@ footer{
     <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:16px;">
       <div style="background:var(--card);border:1px solid var(--border);border-radius:12px;padding:24px 22px;">
         <div style="font-size:1.6rem;margin-bottom:12px;">&#128270;</div>
-        <div style="font-size:0.9rem;color:var(--bright);font-weight:500;margin-bottom:8px;">No benchmark exists yet.</div>
-        <p style="font-size:0.81rem;color:var(--muted);line-height:1.62;">Before TESSERA, researchers had no peer-reviewed global norm to compare their cohort against. Every study defined its own baseline. TESSERA ends that.</p>
+        <div style="font-size:0.9rem;color:var(--bright);font-weight:500;margin-bottom:8px;">A shared benchmark.</div>
+        <p style="font-size:0.81rem;color:var(--muted);line-height:1.62;">Most studies define their own baseline. TESSERA builds a shared one that any study can be compared against.</p>
       </div>
       <div style="background:var(--card);border:1px solid var(--border);border-radius:12px;padding:24px 22px;">
         <div style="font-size:1.6rem;margin-bottom:12px;">&#127760;</div>
         <div style="font-size:0.9rem;color:var(--bright);font-weight:500;margin-bottom:8px;">Multi-site, multi-country data.</div>
-        <p style="font-size:0.81rem;color:var(--muted);line-height:1.62;">Most normative references are single-site or single-country. TESSERA aggregates prospective clinical data across 90+ countries — the first truly global adherence phenotype reference.</p>
+        <p style="font-size:0.81rem;color:var(--muted);line-height:1.62;">Most normative references are single-site or single-country. TESSERA aggregates prospective clinical data from contributing sites in many countries, building toward a global adherence reference.</p>
       </div>
       <div style="background:var(--card);border:1px solid var(--border);border-radius:12px;padding:24px 22px;">
         <div style="font-size:1.6rem;margin-bottom:12px;">&#128221;</div>
         <div style="font-size:0.9rem;color:var(--bright);font-weight:500;margin-bottom:8px;">Citable in grant applications.</div>
-        <p style="font-size:0.81rem;color:var(--muted);line-height:1.62;">A DOI-assigned, peer-reviewed normative reference can anchor the rationale section of any NIH, Wellcome, or Fogarty grant. Reviewers recognize a citable norm as scientific infrastructure, not just data.</p>
+        <p style="font-size:0.81rem;color:var(--muted);line-height:1.62;">A DOI-assigned, peer-reviewed normative reference can anchor the rationale section of any NIH, Wellcome, or Fogarty grant. Reviewers recognize a citable norm as scientific infrastructure.</p>
       </div>
     </div>
 
@@ -2208,130 +1878,7 @@ footer{
 <!-- ═══════════════════════════════════════════════════════════════════
      RESEARCH EXCHANGE
 ═══════════════════════════════════════════════════════════════════════ -->
-<!-- ═══════════════════════════════════════════════════════════════════
-     COMMUNITY — Research Exchange + Researcher Directory (tabbed)
-═══════════════════════════════════════════════════════════════════════ -->
-<section id="community">
-  <div class="container">
-    <div class="comm-tab-strip">
-      <button class="comm-tab active" onclick="switchCommTab('rx',this)">Research Exchange</button>
-      <button class="comm-tab" onclick="switchCommTab('dir',this)">Researcher Directory</button>
-      <button class="comm-tab" onclick="switchCommTab('gateway',this)">Community Gateway</button>
-    </div>
 
-    <!-- Panel: Research Exchange -->
-    <div class="comm-panel" id="comm-rx">
-      <div class="section-label">Global Collaboration <span>&middot; Research Exchange</span></div>
-      <div class="rx-grid" id="research-exchange">
-        <div class="rx-text">
-          <h2>A pinboard for the<br><em>global adherence community.</em></h2>
-          <p>
-            Post active studies, call for international co-investigators, and discover matching
-            cohorts across 40+ countries. Research Affiliate tier and above can post; all tiers
-            can browse and respond to open calls.
-          </p>
-          <a href="https://atlas.adherence.cc" target="_blank" rel="noopener" class="btn-ghost" style="display:inline-flex;margin-top:8px;">View in ATLAS &#8599;</a>
-        </div>
-        <div class="rx-card-mock">
-          <div class="rx-card-header">
-            <div class="rx-card-label">&#9670; Research Exchange</div>
-            <div class="rx-card-count" id="rx-count">Connecting&hellip;</div>
-          </div>
-          <div id="rx-live-posts">
-            <div class="rx-post" style="opacity:0.2;pointer-events:none;" aria-hidden="true">
-              <div class="rx-post-tier"><div class="rx-post-tier-dot" style="background:#d4a843;"></div>&nbsp;</div>
-              <div class="rx-post-title" style="background:rgba(255,255,255,0.06);color:transparent;border-radius:4px;width:80%;">&nbsp;</div>
-              <div class="rx-post-meta" style="background:rgba(255,255,255,0.04);color:transparent;border-radius:3px;width:55%;margin-top:6px;">&nbsp;</div>
-            </div>
-          </div>
-          <div class="rx-lock">&#128274; &nbsp; Join TESSERA to post your study or respond to open calls</div>
-        </div>
-      </div>
-    </div>
-
-    <!-- Panel: Researcher Directory -->
-    <div class="comm-panel" id="comm-dir" style="display:none;">
-      <div class="section-label">Community <span>&middot; Researcher Directory</span></div>
-      <div class="dir-grid" id="researcher-directory">
-        <div class="dir-cards-mock">
-          <div class="dir-count-row" id="dir-count-row">
-            <div class="dir-count-dot" id="dir-count-dot" style="opacity:0.3;"></div>
-            <span id="dir-count-label">ATLAS Researcher Directory &middot; Connecting&hellip;</span>
-          </div>
-          <div id="dir-live-cards">
-            <div class="dir-profile-card" style="opacity:0.25;pointer-events:none;user-select:none;" aria-hidden="true">
-              <div class="dir-profile-top">
-                <div class="dir-avatar" style="background:rgba(255,255,255,0.04);border-color:rgba(255,255,255,0.08);color:transparent;">__</div>
-                <div>
-                  <div class="dir-name" style="background:rgba(255,255,255,0.06);color:transparent;border-radius:4px;width:120px;">&nbsp;</div>
-                  <div class="dir-cred" style="background:rgba(255,255,255,0.04);color:transparent;border-radius:3px;width:80px;margin-top:4px;">&nbsp;</div>
-                </div>
-              </div>
-              <div class="dir-inst" style="background:rgba(255,255,255,0.04);color:transparent;border-radius:3px;width:180px;">&nbsp;</div>
-              <div class="dir-badges"><span class="dir-badge dir-badge-map" style="opacity:0.15;">MAP</span></div>
-            </div>
-          </div>
-        </div>
-        <div class="dir-text">
-          <h2>Find your next<br><em>collaborator by name.</em></h2>
-          <p>
-            Searchable profiles of active TESSERA members: instruments, specialties, region, and
-            institutional affiliation. Each profile is verified to a live ATLAS workspace. Browse
-            by specialty, country, or disease category, and connect directly.
-          </p>
-          <p style="font-size:0.84rem;color:rgba(212,168,67,0.65);font-family:var(--font-mono);letter-spacing:0.06em;margin-top:4px;">
-            Researcher Affiliate tier and above. Profile creation is opt-in.
-          </p>
-          <a href="https://atlas.adherence.cc" target="_blank" rel="noopener" class="btn-ghost" style="display:inline-flex;margin-top:8px;">Access Directory in ATLAS &#8599;</a>
-        </div>
-      </div>
-    </div>
-
-    <!-- Panel: Community Gateway -->
-    <div class="comm-panel" id="comm-gateway" style="display:none;">
-      <div class="section-label">Community <span>&middot; TESSERA Gateway Program</span></div>
-      <div style="display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start;padding-top:16px;">
-        <div>
-          <h2 style="font-family:var(--font-display);font-size:clamp(1.8rem,3vw,2.6rem);font-weight:300;color:#fff;line-height:1.2;margin-bottom:16px;">MAP assessment beyond <em style="color:var(--pe);">the clinic walls.</em></h2>
-          <p style="font-size:0.97rem;color:var(--muted);line-height:1.76;margin-bottom:14px;">The TESSERA Community Gateway is a lightweight, browser-based kiosk tool that allows community pharmacy networks, mobile outreach programs, and telehealth services to administer the MAP assessment without a full ATLAS platform subscription.</p>
-          <p style="font-size:0.97rem;color:var(--muted);line-height:1.76;margin-bottom:14px;">Each participating site is provisioned with a unique site code that serves as its credential. No patient login. No installation. Any browser, any device. A pharmacy staff member starts the session and the patient completes the 8-question MAP assessment at the counter or kiosk.</p>
-          <p style="font-size:0.97rem;color:var(--muted);line-height:1.76;margin-bottom:24px;">Assessments submitted through the Gateway contribute to the ATLAS global MAP dataset, plotted on the live adherence map by site coordinates. Data is governed under the TESSERA GRC compliance framework for the applicable jurisdiction.</p>
-          <div style="display:flex;flex-direction:column;gap:10px;">
-            <div style="display:flex;align-items:flex-start;gap:12px;font-size:0.88rem;color:var(--muted);"><span style="color:var(--pe);flex-shrink:0;margin-top:2px;">&#10003;</span> Available to Institutional Partner members and above</div>
-            <div style="display:flex;align-items:flex-start;gap:12px;font-size:0.88rem;color:var(--muted);"><span style="color:var(--pe);flex-shrink:0;margin-top:2px;">&#10003;</span> Deployed per site via a provisioned SSM profile — no IT integration required</div>
-            <div style="display:flex;align-items:flex-start;gap:12px;font-size:0.88rem;color:var(--muted);"><span style="color:var(--pe);flex-shrink:0;margin-top:2px;">&#10003;</span> Supports 20+ languages with automatic locale detection</div>
-            <div style="display:flex;align-items:flex-start;gap:12px;font-size:0.88rem;color:var(--muted);"><span style="color:var(--pe);flex-shrink:0;margin-top:2px;">&#10003;</span> Patient receives downloadable phenotype report on completion</div>
-            <div style="display:flex;align-items:flex-start;gap:12px;font-size:0.88rem;color:var(--muted);"><span style="color:var(--pe);flex-shrink:0;margin-top:2px;">&#10003;</span> Network-level dashboard for pharmacy chains and multi-site operators</div>
-            <div style="display:flex;align-items:flex-start;gap:12px;font-size:0.88rem;color:var(--muted);"><span style="color:var(--pe);flex-shrink:0;margin-top:2px;">&#10003;</span> Assessments appear as dots on the live ATLAS global MAP globe</div>
-          </div>
-        </div>
-        <div style="display:flex;flex-direction:column;gap:16px;">
-          <div style="background:var(--card);border:1px solid rgba(212,168,67,0.2);border-radius:14px;padding:28px 24px;">
-            <div style="font-family:var(--font-mono);font-size:0.6rem;letter-spacing:0.22em;text-transform:uppercase;color:var(--pe);margin-bottom:10px;">Gateway Use Cases</div>
-            <div style="display:flex;flex-direction:column;gap:12px;">
-              <div style="border-left:2px solid rgba(212,168,67,0.35);padding-left:14px;">
-                <div style="font-size:0.88rem;color:var(--bright);font-weight:500;margin-bottom:3px;">Community Pharmacy Networks</div>
-                <div style="font-size:0.8rem;color:var(--muted);line-height:1.55;">Assess patients at point of dispensing. No clinical setting required. Capture unbiased, real-world adherence phenotypes at scale.</div>
-              </div>
-              <div style="border-left:2px solid rgba(78,156,245,0.35);padding-left:14px;">
-                <div style="font-size:0.88rem;color:var(--bright);font-weight:500;margin-bottom:3px;">Mobile Outreach Programs</div>
-                <div style="font-size:0.8rem;color:var(--muted);line-height:1.55;">Deploy at health fairs, community clinics, and pop-up care sites. Works on any tablet or laptop with a browser — no app, no installation.</div>
-              </div>
-              <div style="border-left:2px solid rgba(16,185,129,0.35);padding-left:14px;">
-                <div style="font-size:0.88rem;color:var(--bright);font-weight:500;margin-bottom:3px;">Telehealth Services</div>
-                <div style="font-size:0.8rem;color:var(--muted);line-height:1.55;">Share the gateway link with patients before a virtual appointment. MAP phenotype data is available in the clinician queue before the call begins.</div>
-              </div>
-            </div>
-          </div>
-          <div style="background:rgba(212,168,67,0.03);border:1px solid rgba(212,168,67,0.14);border-radius:12px;padding:18px 20px;font-size:0.82rem;color:var(--muted);line-height:1.65;">
-            Interested in deploying the TESSERA Community Gateway? Contact <a href="mailto:philip.morisky@scalacartafoundation.org" style="color:rgba(212,168,67,0.75);text-decoration:none;">philip.morisky@scalacartafoundation.org</a> or apply for Institutional Partner membership below.
-          </div>
-        </div>
-      </div>
-    </div>
-
-  </div>
-</section>
 
 <!-- ═══════════════════════════════════════════════════════════════════
      FOUNDING HUB — fully live from tessera_sites/site_001 in Firebase
@@ -2346,12 +1893,13 @@ footer{
 <!-- ═══════════════════════════════════════════════════════════════════
      GRANTS LEDGER — live from tessera_grants in Firebase
 ═══════════════════════════════════════════════════════════════════════ -->
-<section id="grants" style="padding:80px 0;border-top:1px solid var(--border);">
+<!-- Impact ledger: hidden until the first award is issued; remove display:none then -->
+<section id="grants" style="display:none;padding:80px 0;border-top:1px solid var(--border);">
   <div class="container">
     <div style="text-align:center;margin-bottom:48px;">
       <div class="section-label" style="justify-content:center;"><span>&#9670;</span> Transparency</div>
       <h2 style="font-family:var(--font-display);font-size:clamp(2rem,3.2vw,2.8rem);font-weight:300;color:#fff;line-height:1.2;margin-bottom:18px;">Every grant, <em style="font-style:italic;color:var(--pe);">on the record.</em></h2>
-      <p style="font-size:1rem;color:var(--muted);line-height:1.7;max-width:580px;margin:0 auto;">Each time Scala Carta Foundation awards a subscription grant or research fellowship, it appears here. No annual reports. No PDFs. A live ledger, updated the moment an award is issued.</p>
+      <p style="font-size:1rem;color:var(--muted);line-height:1.7;max-width:580px;margin:0 auto;">Each time Scala Carta Foundation awards a research grant or fellowship, it appears here. No annual reports. No PDFs. A live ledger, updated the moment an award is issued.</p>
     </div>
 
     <!-- Counters -->
@@ -2373,11 +1921,11 @@ footer{
     <!-- Impact metrics -->
     <div class="grants-meta-row">
       <div class="grants-meta-cell">
-        <div id="gc-studies" class="grants-meta-val" style="color:var(--cyan);">—</div>
+        <div id="gc-studies" class="grants-meta-val" style="color:var(--cyan);">&ndash;</div>
         <div class="grants-counter-label">Studies Published</div>
       </div>
       <div class="grants-meta-cell">
-        <div id="gc-trained" class="grants-meta-val" style="color:#8b6ff5;">—</div>
+        <div id="gc-trained" class="grants-meta-val" style="color:#8b6ff5;">&ndash;</div>
         <div class="grants-counter-label">Researchers Trained</div>
       </div>
     </div>
@@ -2390,7 +1938,7 @@ footer{
         <div class="grant-researcher">Scala Carta Foundation</div>
         <div class="grant-meta">scalacartafoundation.org &middot; United States</div>
         <div class="grant-value-row">
-          <span class="grant-value">—</span>
+          <span class="grant-value">&ndash;</span>
           <span class="grant-date">Pending</span>
         </div>
         <div class="grant-impact">Awards are recorded here the moment they are issued. This ledger is public and permanent.</div>
@@ -2405,39 +1953,112 @@ footer{
 <!-- ═══════════════════════════════════════════════════════════════════
      DONATE
 ═══════════════════════════════════════════════════════════════════════ -->
+<section id="adhere-ghana" style="padding:80px 0;border-top:1px solid var(--border);">
+  <style>
+    #adhere-ghana .ag-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px;margin:0 0 32px;}
+    #adhere-ghana .ag-stat{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:18px 12px;text-align:center;}
+    #adhere-ghana .ag-num{font-family:var(--font-display);font-size:2rem;font-weight:300;color:var(--pe);line-height:1.1;}
+    #adhere-ghana .ag-lbl{font-family:var(--font-mono);font-size:0.62rem;letter-spacing:0.14em;text-transform:uppercase;color:var(--muted);margin-top:6px;}
+    #adhere-ghana .ag-cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px;margin-bottom:28px;}
+    #adhere-ghana .ag-card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:26px 24px;}
+    #adhere-ghana .ag-card h3{font-family:var(--font-display);font-size:1.5rem;font-weight:300;color:var(--bright);margin:0 0 12px;}
+    #adhere-ghana .ag-card p{font-size:0.9rem;color:var(--muted);line-height:1.7;margin:0 0 12px;}
+    #adhere-ghana .ag-list{list-style:none;padding:0;margin:0 0 4px;}
+    #adhere-ghana .ag-list li{position:relative;padding:0 0 12px 22px;font-size:0.9rem;color:var(--muted);line-height:1.65;}
+    #adhere-ghana .ag-list li::before{content:"";position:absolute;left:0;top:0.55em;width:8px;height:8px;border-radius:50%;background:var(--pe);}
+    #adhere-ghana .ag-list strong{color:var(--bright);font-weight:500;}
+    #adhere-ghana .ag-cta{display:inline-block;padding:13px 26px;border-radius:8px;border:1px solid rgba(212,168,67,0.45);background:rgba(212,168,67,0.12);font-family:var(--font-mono);font-size:0.7rem;letter-spacing:0.12em;text-transform:uppercase;color:var(--pe);cursor:pointer;}
+    #adhere-ghana .ag-cta:hover{background:rgba(212,168,67,0.2);}
+  </style>
+  <div class="container">
+    <div style="text-align:center;margin-bottom:40px;">
+      <div class="section-label" style="justify-content:center;">Featured initiative</div>
+      <h2 style="font-family:var(--font-display);font-size:clamp(2rem,3.5vw,3rem);font-weight:300;color:var(--bright);line-height:1.2;margin-bottom:18px;">ADHERE-Ghana: a tablet for every <em style="font-style:italic;color:var(--pe);">volunteer</em></h2>
+      <p style="font-size:1rem;color:var(--muted);line-height:1.7;max-width:660px;margin:0 auto;">On World Stroke Day, 29 October 2026, Ghana launched <strong style="color:var(--bright);font-weight:500;">ADHERE: Adherence to Prevent Stroke</strong> at the national stroke symposium in Accra. Uncontrolled blood pressure is the leading driver of stroke, and medication adherence is where control is won or lost.</p>
+    </div>
+
+    <div class="ag-stats">
+      <div class="ag-stat"><div class="ag-num">6</div><div class="ag-lbl">Districts</div></div>
+      <div class="ag-stat"><div class="ag-num">1,000</div><div class="ag-lbl">Patients</div></div>
+      <div class="ag-stat"><div class="ag-num">20</div><div class="ag-lbl">Facility networks</div></div>
+      <div class="ag-stat"><div class="ag-num">50</div><div class="ag-lbl">Volunteers</div></div>
+    </div>
+
+    <div class="ag-cols">
+      <div class="ag-card">
+        <h3>The programme</h3>
+        <p>ADHERE is led by SASNET-Ghana with the Ministry of Health and Ghana Health Service, and coordinated in-country by Ad Adams Ebenezer, our Ghana Country Node.</p>
+        <p>Over the next year it follows 1,000 patients in Ho, Afiadenyigba, Keta, Korle Klottey, Oforikrom and Bekwai. Reminders go out in local languages and missed doses are flagged within seven days. The targets are 80% adherence, and blood pressure below 140/90 for 60% of patients. The design is built to be repeated in any health system.</p>
+      </div>
+      <div class="ag-card">
+        <h3>Why tablets</h3>
+        <p>Fifty trained volunteer community health workers monitor patients across the six districts, including remote villages far from a clinic. Each needs a tablet to do the work well. The aim is access: the full ATLAS platform, through the CHW companion app, in the hands of the people closest to patients.</p>
+        <ul class="ag-list">
+          <li><strong>Every assessment reaches ATLAS.</strong> What a volunteer records is scored and added to the programme&rsquo;s picture of the 1,000 patients.</li>
+          <li><strong>It works without a signal.</strong> Assessments are saved on the tablet and sent when the connection returns.</li>
+          <li><strong>Each volunteer signs in with a personal code.</strong> Every record shows who collected it, and one volunteer&rsquo;s access can be switched off without disturbing the team.</li>
+          <li><strong>A red result leads somewhere.</strong> The app gives the patient a referral code to take to the nearest clinic.</li>
+        </ul>
+      </div>
+    </div>
+
+    <p style="font-size:0.84rem;color:var(--muted);line-height:1.7;max-width:760px;margin:0 auto 28px;text-align:center;">Adherence Cartography has donated the ATLAS platform and the CHW companion app to the Scala Carta Foundation specifically for this initiative. The Foundation does not pay Adherence Cartography, and conflicts are managed under our conflict-of-interest policy. The tablets are what remains to be funded.</p>
+
+    <div style="text-align:center;">
+      <button type="button" class="ag-cta" onclick="chooseFund('adhere_ghana',true)">Give to ADHERE-Ghana tablets</button>
+    </div>
+  </div>
+</section>
+
 <section id="donate" style="padding:80px 0;border-top:1px solid var(--border);">
   <div class="container">
     <div id="donation-success-banner">Thank you for your donation. A receipt has been sent to your email. Questions: <a href="mailto:philip.morisky@scalacartafoundation.org" style="color:#10b981;">philip.morisky@scalacartafoundation.org</a></div>
     <div style="text-align:center;margin-bottom:56px;">
-      <div class="section-label" style="justify-content:center;"><span>04</span> Support the Mission</div>
+      <div class="section-label" style="justify-content:center;"><span>04</span> Support Our Work</div>
       <h2 style="font-family:var(--font-display);font-size:clamp(2rem,3.5vw,3rem);font-weight:300;color:#fff;line-height:1.2;margin-bottom:18px;">Fund the science that <em style="font-style:italic;color:var(--pe);">saves lives</em></h2>
-      <p style="font-size:1rem;color:var(--muted);line-height:1.7;max-width:600px;margin:0 auto 12px;">Scala Carta Foundation is an IRS-confirmed 501(c)(3) non-profit public charity. Your donation supports LMIC researcher access, MAP validation studies, and the open evidence infrastructure that makes precision adherence science possible.</p>
+      <p style="font-size:1rem;color:var(--muted);line-height:1.7;max-width:600px;margin:0 auto 12px;">Your gift funds TESSERA Research Grants, fieldwork in low-income settings and the open normative publication. Scala Carta Foundation is a 501(c)(3) public charity, and gifts are tax-deductible to the extent allowed by law.</p>
       <div style="font-family:var(--font-mono);font-size:0.65rem;letter-spacing:0.14em;text-transform:uppercase;color:rgba(46,201,138,0.75);margin-top:8px;">IRS-Confirmed Tax-Exempt &middot; EIN 42-3133499 &middot; Contributions Are Tax-Deductible &middot; Effective June 12, 2026</div>
     </div>
-    <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:48px;">
+    <style>
+      .fund-choice{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px;max-width:760px;margin:0 auto 12px;}
+      .fund-opt{display:flex;gap:12px;align-items:flex-start;background:var(--card);border:1px solid var(--border);border-radius:12px;padding:14px 16px;cursor:pointer;text-align:left;}
+      .fund-opt:has(input:checked){border-color:rgba(212,168,67,0.55);background:rgba(212,168,67,0.07);}
+      .fund-opt input{margin-top:4px;accent-color:#d4a843;}
+      .fund-opt strong{display:block;font-size:0.92rem;font-weight:500;color:var(--bright);margin-bottom:3px;}
+      .fund-opt span{font-size:0.8rem;color:var(--muted);line-height:1.55;}
+      .fund-opt:focus-within{outline:2px solid rgba(212,168,67,0.6);outline-offset:2px;}
+    </style>
+    <div class="fund-choice" role="radiogroup" aria-label="Where should your gift go?">
+      <label class="fund-opt"><input type="radio" name="fund" value="general" checked onchange="chooseFund('general')"><div><strong>Where it is needed most</strong><span>TESSERA research grants, fieldwork in low-income settings and the open normative publication.</span></div></label>
+      <label class="fund-opt"><input type="radio" name="fund" value="adhere_ghana" onchange="chooseFund('adhere_ghana')"><div><strong>ADHERE-Ghana tablets</strong><span>Tablets for the 50 volunteer community health workers following 1,000 patients in Ghana.</span></div></label>
+    </div>
+    <!-- Designation terms: draft wording for the Foundation's board or accountant to confirm before this goes live. -->
+    <p id="fund-note" hidden style="font-size:0.8rem;color:var(--muted);line-height:1.65;max-width:760px;margin:0 auto 24px;text-align:center;">Your gift is designated to the ADHERE-Ghana tablet appeal and will be used for it. If the appeal is fully funded, or the programme cannot go ahead, the Foundation will use any remaining designated funds for the closest purpose within its ADHERE-Ghana work.</p>
+    <div id="fund-spacer" style="height:24px;"></div>
+    <div id="donate-tiers" style="display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:48px;">
       <div style="background:var(--card);border:1px solid var(--border);border-radius:14px;padding:28px 20px;text-align:center;">
         <div style="font-family:var(--font-display);font-size:2rem;font-weight:300;color:var(--pe);margin-bottom:8px;">$100</div>
         <div style="font-family:var(--font-mono);font-size:0.65rem;letter-spacing:0.14em;text-transform:uppercase;color:var(--muted);margin-bottom:14px;">Supporter</div>
-        <p style="font-size:0.82rem;color:var(--muted);line-height:1.65;margin-bottom:20px;">Covers the full annual TESSERA Research Grant for an LMIC graduate student: MAP certification, ATLAS workspace, and a formal letter of permission for their thesis. One gift, one researcher fully equipped for an entire year.</p>
+        <p class="tier-blurb" style="font-size:0.82rem;color:var(--muted);line-height:1.65;margin-bottom:20px;">Covers a year of training and mentoring for an LMIC graduate student: MAP certification, PEACS training, and mentoring through the Research Exchange.</p>
         <button id="donate-btn-supporter" onclick="doDonate('supporter','$100',this)" style="width:100%;padding:10px;border-radius:8px;border:1px solid rgba(212,168,67,0.3);background:rgba(212,168,67,0.06);font-family:var(--font-mono);font-size:0.62rem;letter-spacing:0.12em;text-transform:uppercase;color:rgba(212,168,67,0.8);cursor:pointer;transition:all 0.2s;">Donate $100</button>
       </div>
       <div style="background:var(--card);border:1px solid var(--border);border-radius:14px;padding:28px 20px;text-align:center;">
         <div style="font-family:var(--font-display);font-size:2rem;font-weight:300;color:var(--pe);margin-bottom:8px;">$500</div>
         <div style="font-family:var(--font-mono);font-size:0.65rem;letter-spacing:0.14em;text-transform:uppercase;color:var(--muted);margin-bottom:14px;">Contributor</div>
-        <p style="font-size:0.82rem;color:var(--muted);line-height:1.65;margin-bottom:20px;">Sponsors a Research Affiliate membership for an independent LMIC investigator: three researcher seats, normative benchmarking access, and a publication acknowledgment pathway. The grant tier we receive the most requests for.</p>
+        <p class="tier-blurb" style="font-size:0.82rem;color:var(--muted);line-height:1.65;margin-bottom:20px;">Funds data collection support for an independent LMIC investigator: fieldwork costs and help preparing a contribution to the normative dataset.</p>
         <button id="donate-btn-contributor" onclick="doDonate('contributor','$500',this)" style="width:100%;padding:10px;border-radius:8px;border:1px solid rgba(212,168,67,0.3);background:rgba(212,168,67,0.06);font-family:var(--font-mono);font-size:0.62rem;letter-spacing:0.12em;text-transform:uppercase;color:rgba(212,168,67,0.8);cursor:pointer;transition:all 0.2s;">Donate $500</button>
       </div>
       <div style="background:linear-gradient(135deg,rgba(212,168,67,0.08),rgba(212,168,67,0.02));border:1px solid rgba(212,168,67,0.28);border-radius:14px;padding:28px 20px;text-align:center;position:relative;">
         <div style="position:absolute;top:-11px;left:50%;transform:translateX(-50%);background:var(--pe);color:#080e1a;font-family:var(--font-mono);font-size:0.52rem;letter-spacing:0.14em;text-transform:uppercase;padding:3px 12px;border-radius:20px;white-space:nowrap;font-weight:600;">Most Impactful</div>
         <div style="font-family:var(--font-display);font-size:2rem;font-weight:300;color:var(--pe);margin-bottom:8px;">$2,500</div>
-        <div style="font-family:var(--font-mono);font-size:0.65rem;letter-spacing:0.14em;text-transform:uppercase;color:var(--muted);margin-bottom:14px;">Research Patron</div>
-        <p style="font-size:0.82rem;color:var(--muted);line-height:1.65;margin-bottom:20px;">Partners with a clinical team in a low-income country to run a full MAP validation study: instrument deployment, data collection support, and co-authorship credit on a TESSERA normative dataset publication.</p>
+        <div style="font-family:var(--font-mono);font-size:0.65rem;letter-spacing:0.14em;text-transform:uppercase;color:var(--muted);margin-bottom:14px;" id="tier-label-patron">Research Patron</div>
+        <p class="tier-blurb" style="font-size:0.82rem;color:var(--muted);line-height:1.65;margin-bottom:20px;">Partners with a clinical team in a low-income country to run a full MAP validation study: instrument deployment, data collection support, and co-authorship for the local team on the TESSERA normative publication.</p>
         <button id="donate-btn-patron" onclick="doDonate('patron','$2,500',this)" style="width:100%;padding:10px;border-radius:8px;border:1px solid rgba(212,168,67,0.45);background:rgba(212,168,67,0.12);font-family:var(--font-mono);font-size:0.62rem;letter-spacing:0.12em;text-transform:uppercase;color:rgba(212,168,67,0.9);cursor:pointer;transition:all 0.2s;">Donate $2,500</button>
       </div>
-      <div style="background:var(--card);border:1px solid var(--border);border-radius:14px;padding:28px 20px;text-align:center;">
+      <div id="fellow-card" style="background:var(--card);border:1px solid var(--border);border-radius:14px;padding:28px 20px;text-align:center;">
         <div style="font-family:var(--font-display);font-size:2rem;font-weight:300;color:var(--pe);margin-bottom:8px;">$10,000</div>
         <div style="font-family:var(--font-mono);font-size:0.65rem;letter-spacing:0.14em;text-transform:uppercase;color:var(--muted);margin-bottom:14px;">Foundation Fellow</div>
-        <p style="font-size:0.82rem;color:var(--muted);line-height:1.65;margin-bottom:20px;">Endows a named fellowship for one year: full Validation Partner membership, 10 ATLAS seats, co-authorship rights on consortium publications, and TESSERA Site designation. Your name appears in TESSERA research outputs.</p>
+        <p style="font-size:0.82rem;color:var(--muted);line-height:1.65;margin-bottom:20px;">Endows a named fellowship for one year: funds one LMIC researcher's study from data collection to publication. The fellowship carries your name.</p>
         <a href="mailto:philip.morisky@scalacartafoundation.org?subject=Foundation%20Fellow%20Endowment%20%E2%80%94%20%2410%2C000" style="display:block;padding:10px;border-radius:8px;border:1px solid rgba(212,168,67,0.3);background:rgba(212,168,67,0.06);font-family:var(--font-mono);font-size:0.62rem;letter-spacing:0.12em;text-transform:uppercase;color:rgba(212,168,67,0.8);text-decoration:none;transition:all 0.2s;">Request Invoice</a>
       </div>
     </div>
@@ -2450,7 +2071,7 @@ footer{
         <div>
           <div style="font-family:var(--font-mono);font-size:0.62rem;letter-spacing:0.2em;text-transform:uppercase;color:rgba(46,201,138,0.7);margin-bottom:8px;">IRS Federal Determination &middot; July 28, 2026</div>
           <div style="font-size:1rem;font-weight:500;color:#fff;margin-bottom:10px;">Confirmed 501(c)(3) Public Charity &middot; EIN 42-3133499</div>
-          <p style="font-size:0.86rem;color:var(--muted);line-height:1.72;margin-bottom:14px;">The IRS determination is federal, not just state-level. The Foundation is classified under IRC §170(b)(1)(A)(vi) as a publicly supported organization, the strongest public charity classification available. This means:</p>
+          <p style="font-size:0.86rem;color:var(--muted);line-height:1.72;margin-bottom:14px;">The Foundation is classified under IRC §170(b)(1)(A)(vi) as a publicly supported organization. This means:</p>
           <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;">
             <div style="padding:12px 14px;background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.07);border-radius:8px;">
               <div style="font-family:var(--font-mono);font-size:0.6rem;letter-spacing:0.16em;text-transform:uppercase;color:rgba(46,201,138,0.6);margin-bottom:5px;">Individual Donors</div>
@@ -2466,7 +2087,7 @@ footer{
             </div>
             <div style="padding:12px 14px;background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.07);border-radius:8px;">
               <div style="font-family:var(--font-mono);font-size:0.6rem;letter-spacing:0.16em;text-transform:uppercase;color:rgba(46,201,138,0.6);margin-bottom:5px;">Federal &amp; International Grants</div>
-              <p style="font-size:0.8rem;color:var(--muted);line-height:1.6;">Eligible to receive NIH, Fogarty International Center, PCORI, and WHO-affiliated grant funding.</p>
+              <p style="font-size:0.8rem;color:var(--muted);line-height:1.6;">Can apply for NIH, Fogarty International Center, PCORI, and WHO-affiliated grant funding.</p>
             </div>
           </div>
         </div>
@@ -2480,123 +2101,73 @@ footer{
   </div>
 </section>
 
-<!-- ═══════════════════════════════════════════════════════════════════
-     HOW TO JOIN
-═══════════════════════════════════════════════════════════════════════ -->
 <section id="how-to-join">
   <div class="container">
     <div class="join-intro">
-      <div class="section-label" style="justify-content:center;margin-bottom:14px;">Process <span>&middot; How It Works</span></div>
-      <h2>Three steps to<br><em>join the consortium.</em></h2>
+      <div class="section-label" style="justify-content:center;margin-bottom:14px;"><span>05</span> Join TESSERA</div>
+      <h2>Free for researchers.<br><em>Three steps.</em></h2>
       <p>
-        From inquiry to active membership in under two weeks for most tiers. No complex
-        procurement process. No lengthy onboarding forms.
+        Students, early-career and unfunded researchers apply once, at no cost. Researchers at
+        institutions in low- and middle-income countries are considered for a TESSERA Research Grant
+        in the same application.
       </p>
     </div>
-
     <div class="steps-row">
       <div class="step-card">
         <div class="step-num">1</div>
-        <div class="step-title">Complete the Application</div>
-        <p class="step-desc">
-          Fill out the <a href="#apply" style="color:var(--pe);text-decoration:none;">membership application below</a>
-          with your institution, country, research focus, and preferred tier. Applications are reviewed within 1–2 business days for LMIC Research Grant applicants, and 3–5 business days for all others.
-        </p>
+        <div class="step-title">Apply</div>
+        <p class="step-desc">Complete the <a href="#apply" style="color:var(--pe);text-decoration:none;">application below</a>: about ten minutes, with your institutional email and a short statement about your patients and your question.</p>
       </div>
       <div class="step-card">
         <div class="step-num">2</div>
-        <div class="step-title">Receive Your Membership Package</div>
-        <p class="step-desc">
-          Scala Carta Foundation issues your formal TESSERA membership confirmation, credential
-          letter, TESSERA Study ID, data governance agreement, and — for tiers that include it —
-          your ATLAS workspace key provisioned for your data residency region. LMIC scholarship
-          recipients receive a fee waiver letter alongside their membership package.
-        </p>
+        <div class="step-title">Review</div>
+        <p class="step-desc">The Foundation reviews every application within five business days. Approved members receive a membership letter; grant recipients also receive training and ATLAS access, donated in kind by Adherence Cartography.</p>
       </div>
       <div class="step-card">
         <div class="step-num">3</div>
-        <div class="step-title">Engage and Contribute</div>
-        <p class="step-desc">
-          Post to the Research Exchange. Complete MAP certification. Add your TESSERA credential
-          to your CV and publications. Begin contributing assessments to the global normative
-          dataset. Institutional and above members can activate the Community Gateway for
-          pharmacy and outreach sites.
-        </p>
+        <div class="step-title">Take part</div>
+        <p class="step-desc">Complete MAP certification, run your study, and contribute data to the normative publication. Co-authorship follows contribution, on the same terms for every member.</p>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ═══════════════════════════════════════════════════════════════════
-     CTA
-═══════════════════════════════════════════════════════════════════════ -->
 <section id="cta">
   <div class="container">
     <div class="cta-wrap">
-      <div class="cta-super">Scala Carta Foundation &middot; Global Research Consortium</div>
-      <h2 class="cta-title">
-        Your institution belongs<br>in the <em><a href="/mosaic/" style="color:inherit;text-decoration:none;border-bottom:1px solid rgba(212,168,67,0.35);">TESSERA mosaic.</a></em>
-      </h2>
+      <div class="cta-super">For universities, hospitals and health systems</div>
+      <h2 class="cta-title">Partner with <em>TESSERA.</em></h2>
       <p class="cta-sub">
-        Whether you are a single researcher, a teaching hospital, a medical or health sciences
-        school, or a global pharmaceutical company, TESSERA GRC has a tier built for your scope
-        of work. Every member adds one more tile to the first true map of global medication adherence.
+        Institutional Partners become a named TESSERA site and receive a guided MAP cross-cultural
+        validation protocol, study design support from the Foundation's advisory team, and regular
+        benchmarking reports. Annual partnership dues support the Foundation's programs, with a reduced
+        rate for institutions in low- and middle-income countries.
       </p>
       <div class="cta-buttons">
-        <a href="#apply" class="btn-large btn-primary-large">
-          Apply to Join TESSERA
-        </a>
-        <a href="#donate" class="btn-large btn-outline-large">
-          Support Our Work
-        </a>
-      </div>
-      <div class="cta-note">
-        Questions: <a href="mailto:philip.morisky@scalacartafoundation.org" style="color:inherit;">philip.morisky@scalacartafoundation.org</a> &nbsp;&middot;&nbsp; LMIC Research Grant: 1–2 business days &nbsp;&middot;&nbsp; All other applications: 3–5 business days
+        <a href="#apply" class="btn-large btn-primary-large" onclick="if(typeof pickTier==='function')pickTier(1)">Apply as an institution</a>
+        <a href="mailto:philip.morisky@scalacartafoundation.org" class="btn-large btn-outline-large">Talk to us</a>
       </div>
     </div>
   </div>
 </section>
 
 <!-- ═══════════════════════════════════════════════════════════════════
-     ACCESS PATHWAYS (collapsible: LMIC Grant + RCL)
+     RESEARCH CONTRIBUTION LICENSE (collapsible)
 ═══════════════════════════════════════════════════════════════════════ -->
 <section id="lmic-grant" style="padding:40px 0;">
   <div class="container">
     <div class="pathways-card">
       <button class="pathways-toggle" id="pathways-toggle" onclick="togglePathways(this)">
         <div>
-          <div class="pathways-kicker">Scala Carta Foundation &middot; Special Access Pathways</div>
+          <div class="pathways-kicker">Contribute data without ATLAS</div>
           <div class="pathways-pills">
-            <span class="pathway-pill lmic">LMIC Research Grant &mdash; Free for qualifying researchers</span>
-            <span class="pathway-sep">&middot;</span>
-            <span class="pathway-pill rcl">Research Contribution License &mdash; Data exchange pathway</span>
+            <span class="pathway-pill rcl">Research Contribution License: for researchers whose institutions cannot use external platforms</span>
           </div>
         </div>
         <span class="pathways-chevron">&#9660;</span>
       </button>
       <div class="pathways-expanded" id="pathways-expanded" style="display:none;">
         <div style="padding:40px 0 0;">
-    <div class="lmic-grant-band">
-      <div class="lmic-grant-icon">&#127758;</div>
-      <div class="lmic-grant-body">
-        <div class="lmic-grant-kicker">Scala Carta Foundation &middot; Open Science Program</div>
-        <h2 class="lmic-grant-title">TESSERA <em>LMIC Research Grant</em></h2>
-        <p class="lmic-grant-desc">
-          Graduate students and researchers at institutions in low- and middle-income countries receive a full Student Affiliate membership and ATLAS workspace key at no cost, as a gesture of academic support from the Scala Carta Foundation. No purchase required. No external funding needed.
-        </p>
-        <div class="lmic-grant-details">
-          <div class="lmic-grant-item"><span class="lmic-grant-check">&#10003;</span> Formal letter of permission to use MMAS-8 and MAP in your thesis or study</div>
-          <div class="lmic-grant-item"><span class="lmic-grant-check">&#10003;</span> Full ATLAS Student Workspace, MAP certification, and PEACS training</div>
-          <div class="lmic-grant-item"><span class="lmic-grant-check">&#10003;</span> TESSERA Student Affiliate credential (cited in publications and thesis acknowledgments)</div>
-          <div class="lmic-grant-item"><span class="lmic-grant-check">&#10003;</span> Decision within 1–2 business days</div>
-        </div>
-        <div class="lmic-grant-actions">
-          <a href="#apply" class="lmic-grant-btn" onclick="pickTier(4)">Apply for the TESSERA Research Grant &rarr;</a>
-          <div class="lmic-grant-note">Eligibility is determined by your country of institution. Select your country in the application form to confirm.</div>
-        </div>
-      </div>
-    </div>
-
     <!-- Research Contribution License -->
     <div id="rcl" style="padding:40px 28px 0;">
     <div style="max-width:920px;margin:0 auto;padding:0 24px;">
@@ -2606,15 +2177,13 @@ footer{
           <div style="font-family:var(--font-mono);font-size:0.65rem;letter-spacing:0.3em;text-transform:uppercase;color:rgba(99,179,237,0.55);margin-bottom:10px;">TESSERA &nbsp;·&nbsp; Research Contribution License</div>
           <h2 style="font-family:var(--font-display);font-size:clamp(1.6rem,2.4vw,2.1rem);font-weight:300;color:var(--bright);line-height:1.2;margin-bottom:14px;">Your institution restricts<br>external platforms or subscriptions.</h2>
           <p style="font-size:0.97rem;color:var(--muted);line-height:1.76;margin-bottom:20px;max-width:620px;">Some researchers at funded universities and teaching hospitals cannot use external platforms due to ethics or data management agreements, or cannot pay for software subscriptions under their grant terms. This pathway exists for exactly that situation.</p>
-          <p style="font-size:0.97rem;color:var(--muted);line-height:1.76;margin-bottom:24px;max-width:620px;">The Research Contribution License is a data exchange, not a discount. You receive the full instrument package and a formal letter of permission. In return, you submit a standardized aggregate data summary after data collection is complete. That summary contains no patient identifiers and is designed to fall outside the scope of your ethics documents and data management agreement by default.</p>
+          <p style="font-size:0.97rem;color:var(--muted);line-height:1.76;margin-bottom:24px;max-width:620px;">Through the Research Contribution License, you submit a standardized aggregate data summary after data collection and receive consortium standing and contributor credit. The summary contains no patient identifiers; confirm with your ethics committee and data protection officer that it fits your approvals.</p>
 
           <div style="display:flex;gap:28px;margin-bottom:28px;flex-wrap:wrap;">
             <div style="flex:1;min-width:240px;">
               <div style="font-family:var(--font-mono);font-size:0.65rem;letter-spacing:0.2em;text-transform:uppercase;color:rgba(99,179,237,0.5);margin-bottom:10px;">You receive</div>
               <div style="display:flex;flex-direction:column;gap:7px;">
-                <div style="display:flex;align-items:flex-start;gap:9px;font-size:0.88rem;color:var(--muted);line-height:1.5;"><span style="color:#63b3ed;flex-shrink:0;margin-top:1px;font-size:0.78rem;">&#10003;</span> Validated MMAS-8 instrument in your language version</div>
-                <div style="display:flex;align-items:flex-start;gap:9px;font-size:0.88rem;color:var(--muted);line-height:1.5;"><span style="color:#63b3ed;flex-shrink:0;margin-top:1px;font-size:0.78rem;">&#10003;</span> Scoring key and administration documentation</div>
-                <div style="display:flex;align-items:flex-start;gap:9px;font-size:0.88rem;color:var(--muted);line-height:1.5;"><span style="color:#63b3ed;flex-shrink:0;margin-top:1px;font-size:0.78rem;">&#10003;</span> Formal letter of permission naming your study (citable in ethics submissions and publications)</div>
+
                 <div style="display:flex;align-items:flex-start;gap:9px;font-size:0.88rem;color:var(--muted);line-height:1.5;"><span style="color:#63b3ed;flex-shrink:0;margin-top:1px;font-size:0.78rem;">&#10003;</span> TESSERA Research Associate acknowledgment (citable in thesis and publications)</div>
                 <div style="display:flex;align-items:flex-start;gap:9px;font-size:0.88rem;color:var(--muted);line-height:1.5;"><span style="color:#63b3ed;flex-shrink:0;margin-top:1px;font-size:0.78rem;">&#10003;</span> Your institution named as a contributor in the TESSERA Normative Dataset</div>
               </div>
@@ -2625,27 +2194,27 @@ footer{
                 <div style="display:flex;align-items:flex-start;gap:9px;font-size:0.88rem;color:var(--muted);line-height:1.5;"><span style="color:#63b3ed;flex-shrink:0;margin-top:1px;font-size:0.78rem;">&#8594;</span> Completed TESSERA Normative Contribution Template (Excel)</div>
                 <div style="display:flex;align-items:flex-start;gap:9px;font-size:0.88rem;color:var(--muted);line-height:1.5;"><span style="color:#63b3ed;flex-shrink:0;margin-top:1px;font-size:0.78rem;">&#8594;</span> Item-level Q1-Q8 responses, condition, country, age range, education level</div>
                 <div style="display:flex;align-items:flex-start;gap:9px;font-size:0.88rem;color:var(--muted);line-height:1.5;"><span style="color:#63b3ed;flex-shrink:0;margin-top:1px;font-size:0.78rem;">&#8594;</span> No patient names, ID numbers, dates of birth, or any other identifier</div>
-                <div style="display:flex;align-items:flex-start;gap:9px;font-size:0.88rem;color:var(--muted);line-height:1.5;"><span style="color:#63b3ed;flex-shrink:0;margin-top:1px;font-size:0.78rem;">&#8594;</span> Upload directly on this page — no ATLAS account required</div>
+                <div style="display:flex;align-items:flex-start;gap:9px;font-size:0.88rem;color:var(--muted);line-height:1.5;"><span style="color:#63b3ed;flex-shrink:0;margin-top:1px;font-size:0.78rem;">&#8594;</span> Upload directly on this page. No ATLAS account required.</div>
               </div>
             </div>
           </div>
 
           <div style="background:rgba(99,179,237,0.05);border:1px solid rgba(99,179,237,0.15);border-radius:10px;padding:14px 18px;font-size:0.82rem;color:var(--muted);line-height:1.7;margin-bottom:24px;">
-            <strong style="color:#63b3ed;">GDPR / UK DPA note:</strong> The contribution template contains no personal data as defined under GDPR Art. 4(1) or UK DPA 2018. No Patient ID field exists in the template. Age ranges, not exact ages, are used. Submission does not require ethics amendment or DPA review. If your data governance officer requires written confirmation, contact philip.morisky@scalacartafoundation.org.
+            <strong style="color:#63b3ed;">GDPR / UK DPA note:</strong> The contribution template is designed to contain no personal data under GDPR Art. 4(1) or UK DPA 2018. No Patient ID field exists in the template. Age ranges, not exact ages, are used. If your data governance officer requires written confirmation, contact philip.morisky@scalacartafoundation.org.
           </div>
 
           <!-- RCL Upload Widget -->
           <div style="border-top:1px solid rgba(99,179,237,0.15);margin-top:8px;padding-top:24px;">
 
             <!-- Step 1 -->
-            <div style="font-family:var(--font-mono);font-size:0.58rem;letter-spacing:0.22em;text-transform:uppercase;color:rgba(99,179,237,0.45);margin-bottom:8px;">Step 1 &mdash; Download the template</div>
+            <div style="font-family:var(--font-mono);font-size:0.58rem;letter-spacing:0.22em;text-transform:uppercase;color:rgba(99,179,237,0.45);margin-bottom:8px;">Step 1: Download the template</div>
             <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-bottom:24px;">
               <p style="font-size:0.85rem;color:var(--muted);line-height:1.6;max-width:460px;margin:0;">The template has no Patient ID column. Fill in one row per patient using age ranges and coded responses, then upload below.</p>
               <button onclick="downloadRCLTemplate()" style="flex-shrink:0;background:rgba(99,179,237,0.10);border:1px solid rgba(99,179,237,0.35);border-radius:8px;padding:11px 22px;font-family:var(--font-body);font-size:0.9rem;font-weight:500;color:#63b3ed;cursor:pointer;transition:all 0.2s;" onmouseover="this.style.background='rgba(99,179,237,0.2)'" onmouseout="this.style.background='rgba(99,179,237,0.10)'">&#8675; Download Template</button>
             </div>
 
             <!-- Step 2 -->
-            <div style="font-family:var(--font-mono);font-size:0.58rem;letter-spacing:0.22em;text-transform:uppercase;color:rgba(99,179,237,0.45);margin-bottom:10px;">Step 2 &mdash; Complete your details and upload</div>
+            <div style="font-family:var(--font-mono);font-size:0.58rem;letter-spacing:0.22em;text-transform:uppercase;color:rgba(99,179,237,0.45);margin-bottom:10px;">Step 2: Complete your details and upload</div>
             <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:12px;">
               <input id="rcl-name" type="text" placeholder="Your full name" style="background:rgba(99,179,237,0.04);border:1px solid rgba(99,179,237,0.2);border-radius:7px;padding:10px 13px;color:var(--text);font-family:var(--font-body);font-size:0.85rem;outline:none;transition:border-color 0.18s;" onfocus="this.style.borderColor='rgba(99,179,237,0.5)'" onblur="this.style.borderColor='rgba(99,179,237,0.2)'" />
               <input id="rcl-email" type="email" placeholder="Email address" style="background:rgba(99,179,237,0.04);border:1px solid rgba(99,179,237,0.2);border-radius:7px;padding:10px 13px;color:var(--text);font-family:var(--font-body);font-size:0.85rem;outline:none;transition:border-color 0.18s;" onfocus="this.style.borderColor='rgba(99,179,237,0.5)'" onblur="this.style.borderColor='rgba(99,179,237,0.2)'" />
@@ -2656,7 +2225,7 @@ footer{
             <!-- Drop zone -->
             <div id="rcl-drop" onclick="document.getElementById('rcl-file-input').click()" ondragover="event.preventDefault();this.style.borderColor='rgba(99,179,237,0.6)'" ondragleave="this.style.borderColor='rgba(99,179,237,0.25)'" ondrop="event.preventDefault();this.style.borderColor='rgba(99,179,237,0.25)';handleRCLFile(event.dataTransfer.files[0])" style="border:1.5px dashed rgba(99,179,237,0.25);border-radius:10px;padding:22px;text-align:center;cursor:pointer;transition:border-color 0.18s;margin-bottom:12px;" onmouseover="this.style.borderColor='rgba(99,179,237,0.5)'" onmouseout="this.style.borderColor='rgba(99,179,237,0.25)'">
               <div style="font-size:0.88rem;color:var(--muted);">Drop your completed template here, or <span style="color:#63b3ed;text-decoration:underline;">click to browse</span></div>
-              <div id="rcl-file-label" style="font-family:var(--font-mono);font-size:0.7rem;color:rgba(99,179,237,0.5);margin-top:6px;">No file selected &mdash; .xlsx files only</div>
+              <div id="rcl-file-label" style="font-family:var(--font-mono);font-size:0.7rem;color:rgba(99,179,237,0.5);margin-top:6px;">No file selected (.xlsx files only)</div>
               <input id="rcl-file-input" type="file" accept=".xlsx,.xls" style="display:none;" onchange="handleRCLFile(this.files[0])" />
             </div>
 
@@ -2667,7 +2236,7 @@ footer{
 
             <div style="margin-top:16px;font-size:0.78rem;color:rgba(107,128,153,0.5);line-height:1.6;">
               Can&rsquo;t upload directly? <a href="mailto:philip.morisky@scalacartafoundation.org?subject=RCL%20Data%20Submission&body=Name%3A%0AInstitution%3A%0AStudy%20title%3A%0A%0AAttached%3A%20TESSERA_Normative_Contribution_Template.xlsx" style="color:rgba(99,179,237,0.6);text-decoration:none;" onmouseover="this.style.color='#63b3ed'" onmouseout="this.style.color='rgba(99,179,237,0.6)'">Email your completed file instead.</a>
-              &nbsp;&middot;&nbsp; This pathway is for PhD candidates and postdoctoral researchers at accredited institutions in non-LMIC countries. LMIC researchers use the TESSERA Research Grant above.
+              &nbsp;&middot;&nbsp; This pathway is for PhD candidates and postdoctoral researchers at accredited institutions in non-LMIC countries. Researchers in low- and middle-income countries can apply for a TESSERA Research Grant instead.
             </div>
           </div>
         </div>
@@ -2691,8 +2260,8 @@ footer{
         Join <em style="font-style:italic;color:var(--pe);">TESSERA GRC.</em>
       </h2>
       <p style="font-size:1rem;color:var(--muted);line-height:1.7;max-width:600px;margin:0 auto;">
-        Applications are reviewed within 5 business days. You will receive an ATLAS workspace
-        access code and a formal membership confirmation from the Scala Carta Foundation.
+        Applications are reviewed within five business days. You will receive a formal membership
+        confirmation from the Scala Carta Foundation.
       </p>
     </div>
 
@@ -2723,7 +2292,7 @@ footer{
 
         <!-- Step 1 -->
         <div class="form-step on" id="fs1">
-          <div class="step-h">Step 1 of 3 — Your Identity</div>
+          <div class="step-h">Step 1 of 3: Your Identity</div>
           <div class="frow t2">
             <div class="field">
               <label>Title</label>
@@ -2773,7 +2342,7 @@ footer{
 
         <!-- Step 2 -->
         <div class="form-step" id="fs2">
-          <div class="step-h">Step 2 of 3 — Your Research</div>
+          <div class="step-h">Step 2 of 3: Your Research</div>
           <div class="frow t2">
             <div class="field">
               <label>Institution / University <span class="r">*</span></label>
@@ -2813,7 +2382,7 @@ footer{
           </div>
           <div class="frow">
             <div class="field">
-              <label>Role / Title for Mosaic Tile <span class="fnote">(optional — displayed on your TESSERA mosaic)</span></label>
+              <label>Role / Title for Mosaic Tile <span class="fnote">(optional, displayed on your TESSERA mosaic)</span></label>
               <input type="text" id="f-tile-role" placeholder="e.g. PhD Candidate in Pharmacoepidemiology, University of Porto"/>
             </div>
           </div>
@@ -2886,8 +2455,8 @@ footer{
               <label class="os-check-lbl">
                 <input type="checkbox" id="f-os"/>
                 <div class="os-check-text">
-                  <strong>TESSERA Open Science Program — Research Grant Request</strong>
-                  <p>I am applying from an institution in an eligible region and would like to request full platform access at no cost through the Scala Carta Foundation's Open Science Program. An institutional email address is sufficient verification in most cases. If additional confirmation is needed, a scanned student ID, enrollment letter, or a letter of support from your supervising professor on institution letterhead may be requested by email at <a href="mailto:grants@scalacartafoundation.org" style="color:#10b981;">grants@scalacartafoundation.org</a>.</p>
+                  <strong>TESSERA Open Science Program: Research Grant Request</strong>
+                  <p>I am applying from an institution in an eligible region and would like to request a TESSERA Research Grant at no cost through the Scala Carta Foundation's Open Science Program. An institutional email address is sufficient verification in most cases. If additional confirmation is needed, a scanned student ID, enrollment letter, or a letter of support from your supervising professor on institution letterhead may be requested by email at <a href="mailto:grants@scalacartafoundation.org" style="color:#10b981;">grants@scalacartafoundation.org</a>.</p>
                 </div>
               </label>
             </div>
@@ -2902,11 +2471,11 @@ footer{
 
         <!-- Step 3 -->
         <div class="form-step" id="fs3">
-          <div class="step-h">Step 3 of 3 — Membership &amp; Access</div>
+          <div class="step-h">Step 3 of 3: Membership &amp; Access</div>
           <div id="grant-tier-banner" class="grant-tier-banner">
             <div class="grant-tier-banner-kicker">TESSERA LMIC Research Grant</div>
-            <div class="grant-tier-banner-title">Your tier has been set to Research Affiliate — no payment required.</div>
-            <div class="grant-tier-banner-note">The Board will review your application within 5 business days. If approved, your ATLAS workspace key arrives by email ready to use immediately. Paid membership tiers are shown below for reference only.</div>
+            <div class="grant-tier-banner-title">Your tier has been set to Research Affiliate. No payment required.</div>
+            <div class="grant-tier-banner-note">The Board will review your application within five business days. If approved, your membership confirmation and ATLAS access arrive by email. Institutional partnership is the only paid membership.</div>
           </div>
           <div class="field" style="margin-bottom:16px;">
             <label id="tier-picker-label">Preferred Tier <span class="r">*</span></label>
@@ -2954,14 +2523,14 @@ footer{
           <p class="s-body" id="s-body">
             Thank you for applying to TESSERA GRC. Your application has been submitted to the
             Scala Carta Foundation for review. A confirmation email will arrive within 24 hours,
-            and a membership decision within 1–2 business days for LMIC applicants, or up to 5 business days for all others.
+            and a decision within five business days.
           </p>
           <div class="s-next">
             <div class="s-next-h">What Happens Next</div>
             <div class="s-next-item"><span>1.</span><span>Confirmation email with your application reference number sent to your address.</span></div>
             <div class="s-next-item"><span>2.</span><span>Scala Carta Foundation staff review your application and assign your membership tier.</span></div>
-            <div class="s-next-item"><span>3.</span><span>You receive your ATLAS workspace key by email. The key is ready to use in ATLAS immediately upon receipt, along with your formal TESSERA GRC welcome package.</span></div>
-            <div class="s-next-item"><span>4.</span><span>If approved for the TESSERA Research Grant, your workspace key will arrive by email and is ready to use in ATLAS immediately — no activation payment required.</span></div>
+            <div class="s-next-item"><span>3.</span><span>You receive your formal TESSERA GRC welcome package by email.</span></div>
+            <div class="s-next-item"><span>4.</span><span>TESSERA Research Grant recipients also receive ATLAS access, donated in kind by Adherence Cartography, ready to use immediately.</span></div>
           </div>
         </div>
 
@@ -2973,6 +2542,34 @@ footer{
 <!-- ═══════════════════════════════════════════════════════════════════
      FOOTER
 ═══════════════════════════════════════════════════════════════════════ -->
+<!-- ═══════════════════════════════════════════════════════════════════
+     TRANSPARENCY
+═══════════════════════════════════════════════════════════════════════ -->
+<section id="transparency" style="padding:80px 0;border-top:1px solid var(--border);">
+  <div class="container">
+    <div class="section-label"><span>06</span> Transparency</div>
+    <h2 style="font-family:var(--font-display);font-size:clamp(2rem,3.4vw,2.9rem);font-weight:300;color:#fff;line-height:1.2;margin-bottom:18px;">How we are <em style="font-style:italic;color:var(--pe);">organized.</em></h2>
+    <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-top:28px;" class="scf-transparency">
+      <div style="background:var(--card);border:1px solid var(--border);border-radius:14px;padding:28px 26px;">
+        <div style="font-family:var(--font-mono);font-size:0.62rem;letter-spacing:0.18em;text-transform:uppercase;color:var(--pe);margin-bottom:10px;">Legal status</div>
+        <p style="font-size:0.9rem;color:var(--muted);line-height:1.7;margin:0;">Scala Carta Foundation is a 501(c)(3) public charity (EIN 42-3133499), classified under IRC &sect;170(b)(1)(A)(vi) and registered with the California Attorney General's Registry of Charitable Trusts. Our annual Form 990 will be published here once filed.</p>
+      </div>
+      <div style="background:var(--card);border:1px solid var(--border);border-radius:14px;padding:28px 26px;">
+        <div style="font-family:var(--font-mono);font-size:0.62rem;letter-spacing:0.18em;text-transform:uppercase;color:var(--pe);margin-bottom:10px;">Related party</div>
+        <p style="font-size:0.9rem;color:var(--muted);line-height:1.7;margin:0;">Our founder, Philip Morisky, also founded Adherence Cartography, the company that develops ATLAS and MAP. Adherence Cartography donates ATLAS access for our grant recipients and makes its de-identified Global Dataset available for our open publication. The Foundation does not pay Adherence Cartography, and conflicts are managed under our conflict-of-interest policy.</p>
+      </div>
+      <div style="background:var(--card);border:1px solid var(--border);border-radius:14px;padding:28px 26px;">
+        <div style="font-family:var(--font-mono);font-size:0.62rem;letter-spacing:0.18em;text-transform:uppercase;color:var(--pe);margin-bottom:10px;">Data</div>
+        <p style="font-size:0.9rem;color:var(--muted);line-height:1.7;margin:0;">We work only with de-identified data. How data is attributed, retained and shared across jurisdictions, including GDPR, the UAE PDPL and HIPAA, is set out in the TESSERA Data Governance Charter. <a href="mailto:philip.morisky@scalacartafoundation.org?subject=Data%20Governance%20Charter" style="color:var(--pe);text-decoration:none;">Request the Charter</a>.</p>
+      </div>
+      <div style="background:var(--card);border:1px solid var(--border);border-radius:14px;padding:28px 26px;">
+        <div style="font-family:var(--font-mono);font-size:0.62rem;letter-spacing:0.18em;text-transform:uppercase;color:var(--pe);margin-bottom:10px;">Our name</div>
+        <p style="font-size:0.9rem;color:var(--muted);line-height:1.7;margin:0;"><em>Scala</em> is a scale, something you measure with. <em>Carta</em> is a map or a charter. Together: a measured map of how people live with their treatment, drawn by the people closest to it.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
 <footer>
   <div class="container">
     <div class="footer-inner">
@@ -3037,24 +2634,23 @@ footer{
         <p class="footer-legal">
           Scala Carta Foundation is an IRS-confirmed 501(c)(3) non-profit public charity (EIN 42-3133499, effective June 12, 2026). Contributions are tax-deductible to the full extent permitted by law.
           TESSERA GRC is a program of Scala Carta Foundation.
-          The MAP instrument is independently authored by Philip Morisky. ATLAS is a product of Adherence Cartography,
-          a separate for-profit entity. All TESSERA data is governed by the TESSERA Data Governance Charter.
+          Related party: the Foundation and Adherence Cartography, the company that develops ATLAS and MAP, share a founder, Philip Morisky. Adherence Cartography donates ATLAS access for TESSERA grant recipients; the Foundation does not pay Adherence Cartography. Conflicts are managed under the Foundation's conflict-of-interest policy. The normative publication draws on the ATLAS Global Dataset, operated by Adherence Cartography; contributing sites can opt out in ATLAS. All TESSERA data is governed by the TESSERA Data Governance Charter.
         </p>
       </div>
       <div class="footer-links">
-        <a class="footer-link" href="#what-we-do">About the Foundation</a>
-        <a class="footer-link" href="#membership">Membership Tiers</a>
-        <a class="footer-link" href="#grants">Impact Ledger</a>
-        <a class="footer-link" href="#lmic-grant">LMIC Research Grant</a>
-        <a class="footer-link" href="#research-exchange">Research Exchange</a>
+        <a class="footer-link" href="#what-we-do">What We Do</a>
+        <a class="footer-link" href="#normative">Open Science</a>
+        <a class="footer-link" href="#how-to-join">Join TESSERA</a>
+        <a class="footer-link" href="/mosaic/">The Mosaic</a>
+        <a class="footer-link" href="#adhere-ghana">ADHERE-Ghana</a>
         <a class="footer-link" href="#donate">Support / Donate</a>
-        <a class="footer-link" href="#apply">Apply Now</a>
+        <a class="footer-link" href="#transparency">Transparency</a>
         <a class="footer-link" href="mailto:philip.morisky@scalacartafoundation.org">Contact</a>
       </div>
     </div>
     <div class="footer-bottom">
       <span>&#169; 2026 Scala Carta Foundation. All rights reserved.</span>
-      <span>TESSERA GRC &middot; Adherence Science &middot; IRS-Confirmed 501(c)(3) &middot; EIN 42-3133499</span>
+      <span>501(c)(3) public charity &middot; EIN 42-3133499</span>
     </div>
   </div>
 </footer>
@@ -3623,10 +3219,8 @@ window._toggleHardshipDesc=function(on){
 
 var TIERS=[
   {id:1,color:'#d4a843',label:'Institutional Partner',note:'Universities, hospitals, multi-site research centers.'},
-  {id:2,color:'#38bdf8',label:'Validation Partner',note:'Cross-cultural adaptation and psychometric validation studies.'},
   {id:3,color:'#2ec98a',label:'Research Affiliate',note:'Independent investigators and faculty.'},
   {id:4,color:'#8b6ff5',label:'Student Affiliate',note:'PhD candidates and graduate students.'},
-  {id:5,color:'#f59e0b',label:'Industry Partner',note:'Pharma, biotech, and health technology organizations.'},
 ];
 
 var picker=document.getElementById('tier-picker');
@@ -3688,8 +3282,8 @@ var STRIPE_PRICES={
   }
 };
 var TIER_DISPLAY_PRICES={
-  standard:{1:'$5,999',2:'$1,999',3:'$499',4:'$199'},
-  lmic:    {1:'$999',  2:'$199',  3:'$49', 4:'Free'}
+  standard:{1:'$5,999',3:'Free',4:'Free'},
+  lmic:    {1:'$999',  3:'Free',4:'Free'}
 };
 var lmicMode=false;
 
@@ -3702,45 +3296,15 @@ window.toggleLMIC=function(){
     if(amtEl) amtEl.textContent=TIER_DISPLAY_PRICES[lmicMode?'lmic':'standard'][id];
   });
   var perEl=document.getElementById('period-tier-4');
-  if(perEl) perEl.textContent=lmicMode?'':'/year';
   var ctaEl=document.getElementById('cta-tier-4');
-  if(ctaEl) ctaEl.textContent=lmicMode?'Apply for Free Grant':'Subscribe Now';
+  if(ctaEl) ctaEl.textContent=lmicMode?'Apply for a Research Grant':'Apply';
 };
 
 window.sTierClick=function(tierId,event){
-  // LMIC Student = free grant → let href="#apply" navigate
-  if(lmicMode&&tierId===4){pickTier(4);return true;}
-  event.preventDefault();
-  // Validation (2) + Institutional (1) always go through application review
-  if(tierId===1||tierId===2){pickTier(tierId);window.location.href='#apply';return false;}
-  // Student (4) + Research Affiliate (3) → self-serve Stripe
-  var prices=lmicMode?STRIPE_PRICES.lmic:STRIPE_PRICES.standard;
-  var priceId=prices[tierId];
-  if(!priceId){pickTier(tierId);window.location.href='#apply';return false;}
-  var ctaEl=document.getElementById('cta-tier-'+tierId);
-  if(ctaEl){ctaEl.textContent='Redirecting…';ctaEl.style.pointerEvents='none';}
-  fetch('https://atlas.adherence.cc/stripe-checkout',{
-    method:'POST',
-    headers:{'Content-Type':'application/json'},
-    body:JSON.stringify({
-      priceId:priceId,
-      successUrl:window.location.origin+window.location.pathname+'?checkout=success',
-      cancelUrl:window.location.origin+window.location.pathname+'#membership'
-    })
-  })
-  .then(function(r){return r.json().then(function(d){return{ok:r.ok,status:r.status,data:d};});})
-  .then(function(res){
-    if(res.data&&res.data.url){window.location.href=res.data.url;}
-    else{
-      if(ctaEl){ctaEl.textContent='Subscribe Now';ctaEl.style.pointerEvents='';}
-      var msg=res.data&&res.data.error?res.data.error:'No checkout URL returned (status '+res.status+')';
-      alert('Checkout error: '+msg+'\n\nContact consortium@scalacartafoundation.org if this persists.');
-    }
-  })
-  .catch(function(err){
-    if(ctaEl){ctaEl.textContent='Subscribe Now';ctaEl.style.pointerEvents='';}
-    alert('Network error: '+err.message+'\n\nContact consortium@scalacartafoundation.org.');
-  });
+  // All memberships go through the application; institutions are invoiced after approval.
+  if(event) event.preventDefault();
+  pickTier(tierId);
+  window.location.href='#apply';
   return false;
 };
 
@@ -3756,6 +3320,12 @@ window.sTierClick=function(tierId,event){
   }
   if(window.location.search.indexOf('donated=1')!==-1){
     var banner=document.getElementById('donation-success-banner');
+    if(banner&&window.location.search.indexOf('fund=adhere_ghana')!==-1){
+      var designated=document.createElement('div');
+      designated.textContent='Your gift is designated to the ADHERE-Ghana tablet appeal.';
+      designated.style.marginTop='6px';
+      banner.appendChild(designated);
+    }
     if(banner) banner.style.display='block';
     window.history.replaceState({},'',window.location.pathname);
     setTimeout(function(){
@@ -3771,6 +3341,32 @@ var DONATION_PRICES={
   patron:      'price_1TyZL4DCONQBAuS4zEFvrBG6',
 };
 
+// Where a gift goes: 'general' or 'adhere_ghana'. The checkout function accepts only these two.
+window.__fund='general';
+var TIER_GHANA_TEXT='Designated to the ADHERE-Ghana tablet appeal: tablets running ATLAS and the CHW companion app for volunteer community health workers.';
+window.chooseFund=function(fund,scrollToDonate){
+  if(fund!=='general'&&fund!=='adhere_ghana') return;
+  window.__fund=fund;
+  var ghana=fund==='adhere_ghana';
+  document.querySelectorAll('input[name="fund"]').forEach(function(r){r.checked=(r.value===fund);});
+  document.querySelectorAll('#donate-tiers .tier-blurb').forEach(function(p){
+    if(p.dataset.general===undefined) p.dataset.general=p.textContent;
+    p.textContent=ghana?TIER_GHANA_TEXT:p.dataset.general;
+  });
+  var patron=document.getElementById('tier-label-patron');
+  if(patron) patron.textContent=ghana?'Patron':'Research Patron';
+  var fellow=document.getElementById('fellow-card');
+  if(fellow) fellow.style.display=ghana?'none':'';
+  var tiers=document.getElementById('donate-tiers');
+  if(tiers) tiers.style.gridTemplateColumns=ghana?'repeat(3,1fr)':'repeat(4,1fr)';
+  var note=document.getElementById('fund-note');
+  if(note) note.hidden=!ghana;
+  if(scrollToDonate){
+    var el=document.getElementById('donate');
+    if(el) el.scrollIntoView({behavior:'smooth',block:'start'});
+  }
+};
+
 window.doDonate=function(tier,label,btnEl){
   var priceId=DONATION_PRICES[tier];
   if(!priceId||priceId.indexOf('REPLACE')!==-1){
@@ -3778,16 +3374,14 @@ window.doDonate=function(tier,label,btnEl){
     return;
   }
   if(btnEl){btnEl.textContent='Redirecting…';btnEl.style.pointerEvents='none';}
-  fetch('https://atlas.adherence.cc/stripe-checkout',{method:'POST',headers:{'Content-Type':'application/json'},
-    body:JSON.stringify({priceId:priceId,mode:'payment',donationTier:tier,
-      successUrl:window.location.origin+window.location.pathname+'?donated=1',
-      cancelUrl:window.location.origin+window.location.pathname+'#donate'})})
-  .then(function(r){return r.json().then(function(d){return{ok:r.ok,data:d};});})
+  fetch('/api/checkout',{method:'POST',headers:{'Content-Type':'application/json'},
+    body:JSON.stringify({tier:tier,fund:window.__fund})})
+  .then(function(r){return r.text().then(function(t){var d;try{d=JSON.parse(t);}catch(e){d={error:'The payment service returned an unexpected response (status '+r.status+').'};}return{ok:r.ok,data:d};});})
   .then(function(res){
     if(res.data&&res.data.url){window.location.href=res.data.url;}
     else{
       if(btnEl){btnEl.textContent='Donate '+label;btnEl.style.pointerEvents='';}
-      alert('Checkout error: '+(res.data&&res.data.error?res.data.error:'No checkout URL returned')+'\n\nContact philip.morisky@scalacartafoundation.org.');
+      alert('Checkout error: '+(res.data&&res.data.error?res.data.error:'No checkout URL returned')+(res.data&&res.data.stripe?' ['+res.data.stripe+']':'')+'\n\nContact philip.morisky@scalacartafoundation.org.');
     }
   })
   .catch(function(err){
@@ -3909,7 +3503,7 @@ window.submitApp=async function(){
     document.getElementById('s-ref').textContent=ref;
     var _sbody=document.getElementById('s-body');
     var _hardshipFlag=!!(document.getElementById('f-hardship')&&document.getElementById('f-hardship').checked);
-    if(_sbody){var _timeline=lmicEligible?'<strong style="color:#10b981;">1&#8211;2 business days</strong> (LMIC Research Grant pathway).':_hardshipFlag?'3&#8211;5 business days. Your hardship exception request has been noted and will be reviewed by the Board alongside your application.':'3&#8211;5 business days.';_sbody.innerHTML='Thank you for applying to TESSERA GRC. Your application has been submitted to the Scala Carta Foundation for review. A confirmation email will arrive within 24 hours, and a membership decision within '+_timeline;}
+    if(_sbody){var _timeline=_hardshipFlag?'five business days. Your hardship exception request has been noted and will be reviewed by the Board alongside your application.':'five business days.';_sbody.innerHTML='Thank you for applying to TESSERA GRC. Your application has been submitted to the Scala Carta Foundation for review. A confirmation email will arrive within 24 hours, and a decision within '+_timeline;}
     document.querySelector('.form-shell').scrollIntoView({behavior:'smooth',block:'start'});
   }catch(e){
     err.textContent='Submission failed — please try again or contact philip.morisky@scalacartafoundation.org.';
